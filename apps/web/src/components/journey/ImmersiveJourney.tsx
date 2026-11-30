@@ -13,7 +13,7 @@ export interface JourneyEra { photo?: JourneyPhoto | null; key: string; slug: st
 export default function ImmersiveJourney({ eras, fallback }: { eras: JourneyEra[]; fallback: React.ReactNode }) {
   const N = eras.length;
   const wrap = useRef<HTMLDivElement>(null), flags = useRef<HTMLImageElement>(null);
-  const photoEls = useRef<(HTMLElement | null)[]>([]), cursor = useRef<HTMLDivElement>(null), panels = useRef<(HTMLDivElement | null)[]>([]), railDots = useRef<(HTMLButtonElement | null)[]>([]);
+  const intro = useRef<HTMLDivElement>(null), photoEls = useRef<(HTMLElement | null)[]>([]), cursor = useRef<HTMLDivElement>(null), panels = useRef<(HTMLDivElement | null)[]>([]), railDots = useRef<(HTMLButtonElement | null)[]>([]);
   const state = world;                                   // shared with the persistent WebGL scene in the root layout
   const mode = useWorldMode();
   const [profile, setProfile] = useState<Profile>("auto"), [sound, setSound] = useState(false);
@@ -34,12 +34,13 @@ export default function ImmersiveJourney({ eras, fallback }: { eras: JourneyEra[
     // word-masked headings: each word slides up out of an overflow mask, staggered, as its era arrives
     const words = panels.current.map((el) => el ? [...el.querySelectorAll<HTMLElement>("[data-w]")] : []);
     const tick = (time: number) => {
-      const e = eraFloat(state.p, N), ra = smooth((e - 2.7) / 0.5) * (1 - smooth((e - 5.2) / 0.5));
+      const e = eraFloat(state.p, N); if (intro.current) intro.current.style.opacity = String(1 - smooth(e / 0.38));
+      const ra = smooth((e - 2.7) / 0.5) * (1 - smooth((e - 5.2) / 0.5));
       amb.current?.update(0.3 + 0.7 * Math.abs(Math.sin(e * 1.3)) * (e > 3.6 && e < 5.2 ? 1.2 : 0.7), ra);
       panels.current.forEach((el, i) => { if (!el) return; const o = panelOpacity(e, i), d = e - (i + 0.5);
         el.style.opacity = String(Math.min(1, o * 1.6)); el.style.pointerEvents = o > 0.6 ? "auto" : "none"; el.setAttribute("aria-hidden", o > 0.15 ? "false" : "true");
         el.style.transform = `translate3d(0,${(-d * 60).toFixed(1)}px,0)`;
-        words[i].forEach((w, k) => { const r = clamp(o * 1.5 - k * 0.12); w.style.transform = `translate3d(0,${((1 - smooth(r)) * 115).toFixed(1)}%,0)`; });
+        words[i].forEach((w, k) => { const r = clamp(o * 2.6 - k * 0.1); w.style.transform = `translate3d(0,${((1 - smooth(r)) * 115).toFixed(1)}%,0)`; });
         el.querySelectorAll<HTMLElement>("[data-fade]").forEach((f, k) => { f.style.opacity = String(clamp(o * 1.6 - 0.25 - k * 0.06)); }); });
       eras.forEach((_, i) => { const el = photoEls.current[i]; if (!el) return; const o = panelOpacity(e, i), d = e - (i + 0.5), sat = smooth((e - 5) / 0.8);
         el.style.opacity = String(Math.min(1, o * 1.5)); el.style.transform = `translate3d(${(d * 90).toFixed(1)}px,${(-d * 120).toFixed(1)}px,0) rotate(${(d * 2).toFixed(2)}deg)`;
@@ -60,6 +61,13 @@ export default function ImmersiveJourney({ eras, fallback }: { eras: JourneyEra[
         <img ref={flags} src="/art/bg/prayer-flag-sky.svg" alt="" aria-hidden className="absolute top-0 left-1/2 w-[110vw] max-w-none pointer-events-none"
           style={{ opacity: 0, clipPath: "inset(0 0 70% 0)", WebkitMaskImage: "linear-gradient(to bottom,#000 14%,transparent 29%)", maskImage: "linear-gradient(to bottom,#000 14%,transparent 29%)" }} />
         <div aria-hidden className="absolute inset-0 pointer-events-none" style={{ background: "linear-gradient(90deg, rgba(5,5,8,.58) 0%, rgba(5,5,8,.22) 38%, transparent 62%)" }} />
+        <div ref={intro} aria-hidden className="absolute inset-0 z-[3] flex flex-col items-center justify-center text-center px-6 pointer-events-none">
+          <p className="label !text-[#F4C430] animate-[introIn_1.4s_.2s_both]">Through the Ages</p>
+          <p className="font-display text-6xl md:text-9xl tracking-[0.3em] mt-3 animate-[introIn_1.6s_.4s_both]" style={{ textShadow: "0 4px 60px rgba(0,0,0,.8)" }}>DRUK YUL</p>
+          <p lang="dz" className="dz text-3xl md:text-5xl text-[#F4C430] mt-2 animate-[introIn_1.6s_.8s_both]">འབྲུག་ཡུལ།</p>
+          <p className="mt-10 text-base md:text-lg max-w-md animate-[introIn_1.6s_1.2s_both]" style={{ textShadow: "0 1px 14px rgba(0,0,0,.8)" }}>Nine chapters, from the earliest traces to a living nation. Scroll to begin.</p>
+          <span className="mt-8 block w-px h-14 bg-[#F4C430] origin-top animate-[introLine_1.8s_1.6s_infinite]" />
+        </div>
         {eras.map((e, i) => (
           <div key={e.key} ref={(el) => { panels.current[i] = el; }} className="absolute inset-0 flex items-center px-[7vw]" style={{ opacity: i === 0 ? 1 : 0 }}>
             {e.photo && <figure ref={(el) => { photoEls.current[i] = el; }} className="absolute right-[7vw] top-1/2 -mt-[19vh] w-[34vw] max-w-[540px] max-md:hidden will-change-transform" style={{ opacity: 0 }}>
