@@ -1,0 +1,326 @@
+[
+ {
+  "id": "per-zhabdrung-ngawang-namgyal",
+  "slug": "zhabdrung-ngawang-namgyal",
+  "kind": "person",
+  "name": "Zhabdrung Ngawang Namgyal",
+  "dzongkha": null,
+  "role": "Religious and political unifier of Bhutan",
+  "born": "1594",
+  "died": "1651",
+  "datePrecision": "year",
+  "summary": "Tibetan-born Drukpa Kagyu master who came to Bhutan in 1616 and is traditionally credited with unifying the country and establishing its dual system of governance. The year of death (1651) is the conventional date; Bhutanese tradition records that his death was kept private for decades.",
+  "classification": [
+   "historically-documented",
+   "religious-tradition"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-ugyen-wangchuck",
+  "slug": "ugyen-wangchuck",
+  "kind": "person",
+  "name": "Ugyen Wangchuck",
+  "dzongkha": null,
+  "role": "First Druk Gyalpo",
+  "born": "1862",
+  "died": "1926",
+  "datePrecision": "year",
+  "summary": "Trongsa Penlop who became the first hereditary king of Bhutan in 1907.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-jigme-wangchuck",
+  "slug": "jigme-wangchuck",
+  "kind": "person",
+  "name": "Jigme Wangchuck",
+  "dzongkha": null,
+  "role": "Second Druk Gyalpo",
+  "born": "1905",
+  "died": "1952",
+  "datePrecision": "year",
+  "summary": "Second hereditary king of Bhutan, reigning from 1926 until his death in 1952.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-jigme-dorji-wangchuck",
+  "slug": "jigme-dorji-wangchuck",
+  "kind": "person",
+  "name": "Jigme Dorji Wangchuck",
+  "dzongkha": null,
+  "role": "Third Druk Gyalpo",
+  "born": "1929",
+  "died": "1972",
+  "datePrecision": "year",
+  "summary": "Third hereditary king (reigned 1952–1972), associated with the establishment of the National Assembly and the opening of Bhutan to planned development.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-jigme-singye-wangchuck",
+  "slug": "jigme-singye-wangchuck",
+  "kind": "person",
+  "name": "Jigme Singye Wangchuck",
+  "dzongkha": null,
+  "role": "Fourth Druk Gyalpo",
+  "born": "1955",
+  "died": null,
+  "datePrecision": "year",
+  "summary": "Fourth hereditary king (reigned 1972–2006), who abdicated in favour of his son in 2006.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-jigme-khesar-namgyel-wangchuck",
+  "slug": "jigme-khesar-namgyel-wangchuck",
+  "kind": "person",
+  "name": "Jigme Khesar Namgyel Wangchuck",
+  "dzongkha": null,
+  "role": "Fifth Druk Gyalpo",
+  "born": "1980",
+  "died": null,
+  "datePrecision": "year",
+  "summary": "Fifth hereditary king, on the throne since December 2006 and crowned in November 2008.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-constitution2008",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-pema-lingpa",
+  "slug": "pema-lingpa",
+  "kind": "person",
+  "name": "Pema Lingpa",
+  "dzongkha": null,
+  "role": "Treasure revealer (terton)",
+  "born": "1450",
+  "died": "1521",
+  "datePrecision": "year",
+  "summary": "Influential Buddhist treasure revealer whose lineage is central to religious life in central and eastern Bhutan. Dates are the commonly given ones.",
+  "classification": [
+   "religious-tradition",
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-phajo-drugom-zhigpo",
+  "slug": "phajo-drugom-zhigpo",
+  "kind": "person",
+  "name": "Phajo Drugom Zhigpo",
+  "dzongkha": null,
+  "role": "Drukpa Kagyu teacher",
+  "born": "1184",
+  "died": "1251",
+  "datePrecision": "year",
+  "summary": "Tibetan Drukpa Kagyu master traditionally credited with establishing the Drukpa lineage in western Bhutan in the thirteenth century.",
+  "classification": [
+   "religious-tradition",
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-songtsen-gampo",
+  "slug": "songtsen-gampo",
+  "kind": "person",
+  "name": "Songtsen Gampo",
+  "dzongkha": null,
+  "role": "Tibetan emperor (traditional accounts)",
+  "born": "0650",
+  "died": null,
+  "datePrecision": "approximate",
+  "summary": "Seventh-century Tibetan ruler. Later Buddhist tradition attributes temple-building in the Himalayan region to him; the historical basis of these attributions is debated.",
+  "classification": [
+   "historically-documented",
+   "religious-tradition"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "per-guru-padmasambhava",
+  "slug": "guru-padmasambhava",
+  "kind": "person",
+  "name": "Guru Padmasambhava",
+  "dzongkha": null,
+  "role": "Buddhist master (traditional accounts)",
+  "born": "0750",
+  "died": null,
+  "datePrecision": "approximate",
+  "summary": "Master venerated across the Himalaya as a bringer of Buddhism. Accounts of his visits to Bhutan come from religious tradition rather than contemporaneous documents.",
+  "classification": [
+   "religious-tradition"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ }
+]

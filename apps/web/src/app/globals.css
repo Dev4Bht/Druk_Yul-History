@@ -1,0 +1,36 @@
+@import "tailwindcss";
+/* Classical book palette: paper + ink + maroon rubrication. Gold is hairline ornament only. */
+:root{--paper:#F2E8D5;--ink:#191612;--maroon:#791D2D;--orange:#FF6B00;--gold:#C5A059;--blue:#234C83;--forest:#284E3B;--yellow:#F4C430;
+ --bg:var(--paper);--fg:var(--ink);--rubric:var(--maroon);--rule:rgba(25,22,18,.32);--rule-strong:rgba(25,22,18,.7)}
+@theme inline{--color-bg:var(--bg);--color-fg:var(--fg);--color-rubric:var(--rubric);--color-rule:var(--rule);--color-gold:var(--gold);--color-royal:var(--yellow);--color-saffron:var(--orange);--color-ink:var(--ink);--color-paper:var(--paper);
+ --font-display:var(--font-cormorant),Georgia,serif;--font-body:var(--font-source),Georgia,serif;--font-tibetan:var(--font-tibetan),"Noto Serif Tibetan",serif}
+html{background:var(--bg);color:var(--fg)}
+body{font-family:var(--font-body);line-height:1.75;font-size:1.125rem;background:var(--bg);color:var(--fg);
+ background-image:radial-gradient(rgba(121,29,45,.045),transparent 70%)}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.1}
+:focus-visible{outline:2px solid var(--rubric);outline-offset:3px}
+/* print-like furniture */
+.label{font-variant:small-caps;letter-spacing:.14em;text-transform:lowercase;font-size:.95rem;color:var(--rubric)}
+.hr-double{border:0;border-top:1px solid var(--rule-strong);border-bottom:1px solid var(--rule-strong);height:4px;margin:0}
+.rule{height:1px;background:var(--rule-strong)}
+.ornament{display:flex;align-items:center;gap:.8rem;justify-content:center;color:var(--rubric)}
+.ornament::before,.ornament::after{content:"";height:1px;background:var(--rule-strong);flex:1;max-width:9rem}
+.ornament i{width:.5rem;height:.5rem;transform:rotate(45deg);border:1px solid currentColor;display:block}
+.dropcap{display:flow-root}
+.dropcap::first-letter{font-family:var(--font-display);font-weight:600;float:left;font-size:4.6rem;line-height:.82;padding:.35rem .6rem 0 0;color:var(--rubric)}
+.dz{font-family:var(--font-tibetan)}
+a.link{color:var(--rubric);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.btn{display:inline-block;padding:.8rem 2rem;background:var(--ink);color:var(--paper);letter-spacing:.14em;font-variant:small-caps;text-transform:lowercase}
+.btn:hover{background:var(--maroon)}
+.btn-ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.btn-ghost:hover{background:var(--paper);color:var(--ink)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--ink);color:var(--paper);padding:.5rem 1rem;z-index:99}
+/* Dark plate (opening only) */
+.stage{--bg:#0b0a08;--fg:#F2E8D5;--rubric:#F4C430;--rule:rgba(197,160,89,.5);--rule-strong:rgba(197,160,89,.85)}
+/* Old days (Eras I-V): black-and-white printed paper */
+.theme-mono{--bg:#e8e8e6;--fg:#111;--rubric:#111;--rule:rgba(0,0,0,.3);--rule-strong:rgba(0,0,0,.75);--gold:#777;--orange:#444;--maroon:#111;
+ background:var(--bg);color:var(--fg)}
+.theme-mono:not(header){min-height:70svh;padding-bottom:3rem}
+.theme-mono img,.theme-mono video,.theme-mono canvas{filter:grayscale(1) contrast(1.05)}
+.theme-mono .btn:hover{background:#444}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

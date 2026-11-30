@@ -1,0 +1,221 @@
+[
+ {
+  "id": "plc-punakha-dzong",
+  "slug": "punakha-dzong",
+  "kind": "place",
+  "name": "Punakha Dzong",
+  "dzongkha": null,
+  "placeType": "dzong",
+  "coordinates": {
+   "lat": 27.5833,
+   "lon": 89.8617,
+   "accuracy": "approximate (~1-2 km); to be verified against survey data"
+  },
+  "summary": "Dzong at the confluence of the Pho Chhu and Mo Chhu rivers, historically a seat of government and winter residence of the central monastic body.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "plc-simtokha-dzong",
+  "slug": "simtokha-dzong",
+  "kind": "place",
+  "name": "Simtokha Dzong",
+  "dzongkha": null,
+  "placeType": "dzong",
+  "coordinates": {
+   "lat": 27.4283,
+   "lon": 89.674,
+   "accuracy": "approximate (~1-2 km); to be verified against survey data"
+  },
+  "summary": "Dzong near Thimphu traditionally regarded as the first built by Zhabdrung in Bhutan.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "plc-paro-taktsang",
+  "slug": "paro-taktsang",
+  "kind": "place",
+  "name": "Paro Taktsang",
+  "dzongkha": null,
+  "placeType": "lhakhang",
+  "coordinates": {
+   "lat": 27.4916,
+   "lon": 89.3636,
+   "accuracy": "approximate (~1-2 km); to be verified against survey data"
+  },
+  "summary": "Cliffside monastery in Paro associated by tradition with Guru Padmasambhava.",
+  "classification": [
+   "religious-tradition",
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "plc-kyichu-lhakhang",
+  "slug": "kyichu-lhakhang",
+  "kind": "place",
+  "name": "Kyichu Lhakhang",
+  "dzongkha": null,
+  "placeType": "lhakhang",
+  "coordinates": {
+   "lat": 27.4295,
+   "lon": 89.3835,
+   "accuracy": "approximate (~1-2 km); to be verified against survey data"
+  },
+  "summary": "Temple in Paro that tradition links to the seventh-century temple-building attributed to Songtsen Gampo.",
+  "classification": [
+   "religious-tradition",
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "plc-jambay-lhakhang",
+  "slug": "jambay-lhakhang",
+  "kind": "place",
+  "name": "Jambay Lhakhang",
+  "dzongkha": null,
+  "placeType": "lhakhang",
+  "coordinates": {
+   "lat": 27.5547,
+   "lon": 90.7399,
+   "accuracy": "approximate (~1-2 km); to be verified against survey data"
+  },
+  "summary": "Temple in Bumthang that tradition links to the seventh-century temple-building attributed to Songtsen Gampo.",
+  "classification": [
+   "religious-tradition",
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "plc-trongsa-dzong",
+  "slug": "trongsa-dzong",
+  "kind": "place",
+  "name": "Trongsa Dzong",
+  "dzongkha": null,
+  "placeType": "dzong",
+  "coordinates": {
+   "lat": 27.5014,
+   "lon": 90.5089,
+   "accuracy": "approximate (~1-2 km); to be verified against survey data"
+  },
+  "summary": "Dzong in central Bhutan, historically the seat of the Trongsa Penlop.",
+  "classification": [
+   "historically-documented"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ }
+]

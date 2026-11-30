@@ -1,0 +1,16 @@
+[
+  {"id":"src-nlab","title":"National Library and Archives of Bhutan","type":"institution","url":"https://www.library.gov.bt/","author":null,"year":null,"reuse":"to-verify","robotsProbe":"unreachable from build host on 2026-11-27"},
+  {"id":"src-nmb","title":"National Museum of Bhutan","type":"institution","url":"https://nationalmuseum.gov.bt/","author":null,"year":null,"reuse":"to-verify","robotsProbe":"robots.txt HTTP 200 on 2026-11-27"},
+  {"id":"src-doc","title":"Department of Culture and Dzongkha Development","type":"government","url":"https://doc.gov.bt/","author":null,"year":null,"reuse":"to-verify","robotsProbe":"unreachable from build host on 2026-11-27"},
+  {"id":"src-cbs","title":"Centre for Bhutan and GNH Studies / Journal of Bhutan Studies","type":"journal","url":"https://bhutanstudies.org.bt/","author":null,"year":null,"reuse":"to-verify","robotsProbe":"robots.txt HTTP 200 on 2026-11-27"},
+  {"id":"src-bcl","title":"Bhutan Cultural Library (University of Virginia)","type":"archive","url":"https://bhutan.virginia.edu/","author":null,"year":null,"reuse":"per-item-licence","robotsProbe":"robots.txt HTTP 200 on 2026-11-27"},
+  {"id":"src-bdrc","title":"Buddhist Digital Resource Center","type":"archive","url":"https://www.bdrc.io/","author":null,"year":null,"reuse":"per-item-licence","robotsProbe":"robots.txt HTTP 200 on 2026-11-27"},
+  {"id":"src-ia","title":"Internet Archive","type":"archive","url":"https://archive.org/","author":null,"year":null,"reuse":"per-item-licence","robotsProbe":"robots.txt HTTP 200 on 2026-11-27"},
+  {"id":"src-wmc","title":"Wikimedia Commons","type":"media","url":"https://commons.wikimedia.org/","author":null,"year":null,"reuse":"per-item-licence","robotsProbe":"robots.txt HTTP 200 on 2026-11-27"},
+  {"id":"src-eap","title":"British Library Endangered Archives Programme","type":"archive","url":"https://eap.bl.uk/","author":null,"year":null,"reuse":"per-item-licence","robotsProbe":"robots.txt HTTP 202 on 2026-11-27"},
+  {"id":"src-anu","title":"Australian National University Digital Collections","type":"archive","url":"https://digitalcollections.anu.edu.au/","author":null,"year":null,"reuse":"to-verify","robotsProbe":"unreachable from build host on 2026-11-27"},
+  {"id":"src-phuntsho2013","title":"The History of Bhutan","type":"book","url":null,"author":"Karma Phuntsho","year":2013,"reuse":"metadata-and-summary-only","robotsProbe":"n/a","notes":"Copyrighted. Pages not yet checked for any citation."},
+  {"id":"src-aris1979","title":"Bhutan: The Early History of a Himalayan Kingdom","type":"book","url":null,"author":"Michael Aris","year":1979,"reuse":"metadata-and-summary-only","robotsProbe":"n/a","notes":"Copyrighted. Pages not yet checked for any citation."},
+  {"id":"src-constitution2008","title":"The Constitution of the Kingdom of Bhutan (2008)","type":"government","url":null,"author":"Royal Government of Bhutan","year":2008,"reuse":"to-verify","robotsProbe":"n/a","notes":"Official URL to be added once confirmed."},
+  {"id":"src-unmembers","title":"United Nations — Member States","type":"institution","url":"https://www.un.org/en/about-us/member-states","author":null,"year":null,"reuse":"to-verify","robotsProbe":"not probed"}
+]

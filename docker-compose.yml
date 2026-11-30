@@ -1,0 +1,13 @@
+# Local development services. The site itself runs without any of these
+# (content is read from /content JSON); Postgres is for the archive/search/admin phases.
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: druk
+      POSTGRES_PASSWORD: druk_dev_only
+      POSTGRES_DB: drukyul
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data", "./database/init:/docker-entrypoint-initdb.d:ro"]
+volumes:
+  pgdata:

@@ -1,0 +1,619 @@
+[
+ {
+  "id": "evt-songtsen-gampo-temples",
+  "slug": "songtsen-gampo-temples",
+  "kind": "event",
+  "title": "Traditional accounts of seventh-century temple-building",
+  "dzongkha": null,
+  "era": "II",
+  "start": "0650",
+  "end": null,
+  "datePrecision": "approximate",
+  "summary": "Later Buddhist tradition says Songtsen Gampo had temples built across the Himalayan region, including Kyichu in Paro and Jambay in Bumthang.",
+  "description": "Bhutanese and Tibetan religious histories attribute the founding of Kyichu Lhakhang and Jambay Lhakhang to the seventh-century Tibetan ruler Songtsen Gampo. These are traditional accounts recorded long after the period; they should not be read as archaeologically established. Scholars discuss how far such attributions reflect early history.",
+  "classification": [
+   "religious-tradition",
+   "academic-interpretation"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-songtsen-gampo"
+  ],
+  "places": [
+   "plc-kyichu-lhakhang",
+   "plc-jambay-lhakhang"
+  ],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-padmasambhava-bumthang",
+  "slug": "padmasambhava-bumthang",
+  "kind": "event",
+  "title": "Traditional accounts of Guru Padmasambhava in Bumthang",
+  "dzongkha": null,
+  "era": "II",
+  "start": "0750",
+  "end": null,
+  "datePrecision": "approximate",
+  "summary": "Bhutanese tradition holds that Guru Padmasambhava visited Bumthang and Paro in the eighth century.",
+  "description": "Religious tradition describes Padmasambhava's visits to Bumthang and the meditation associated with Paro Taktsang. These accounts belong to the tradition of Buddhist hagiography and treasure literature and are recorded as religious tradition, not as independently documented events.",
+  "classification": [
+   "religious-tradition"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-guru-padmasambhava"
+  ],
+  "places": [
+   "plc-paro-taktsang"
+  ],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-zhabdrung-arrival-1616",
+  "slug": "zhabdrung-arrival-1616",
+  "kind": "event",
+  "title": "Zhabdrung Ngawang Namgyal arrives in Bhutan",
+  "dzongkha": null,
+  "era": "IV",
+  "start": "1616",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "Zhabdrung Ngawang Namgyal came to Bhutan in 1616, beginning the process that led to the unification of the country.",
+  "description": "After leaving Tibet, Zhabdrung Ngawang Namgyal settled in western Bhutan in 1616, building on the earlier Drukpa Kagyu presence there. Over the following decades he consolidated religious and political authority, built dzongs and established a dual system of governance.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-zhabdrung-ngawang-namgyal"
+  ],
+  "places": [],
+  "related": [
+   "evt-simtokha-dzong-1629"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-simtokha-dzong-1629",
+  "slug": "simtokha-dzong-1629",
+  "kind": "event",
+  "title": "Construction of Simtokha Dzong",
+  "dzongkha": null,
+  "era": "IV",
+  "start": "1629",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "Simtokha Dzong, traditionally the first dzong built by Zhabdrung, was founded in 1629.",
+  "description": "Simtokha Dzong is commonly dated to 1629 and described as the first dzong built by Zhabdrung in Bhutan. The dating should be re-checked against primary sources by an editor.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-zhabdrung-ngawang-namgyal"
+  ],
+  "places": [
+   "plc-simtokha-dzong"
+  ],
+  "related": [
+   "evt-zhabdrung-arrival-1616"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-punakha-dzong-1637",
+  "slug": "punakha-dzong-1637",
+  "kind": "event",
+  "title": "Construction of Punakha Dzong",
+  "dzongkha": null,
+  "era": "IV",
+  "start": "1637",
+  "end": "1638",
+  "datePrecision": "approximate",
+  "summary": "Punakha Dzong was built in the late 1630s and became a major centre of religious and political life.",
+  "description": "Punakha Dzong was built under Zhabdrung, with sources commonly giving 1637 or 1637–38. The precise date varies between accounts and is recorded here as approximate.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-zhabdrung-ngawang-namgyal"
+  ],
+  "places": [
+   "plc-punakha-dzong"
+  ],
+  "related": [
+   "evt-zhabdrung-arrival-1616"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-duar-war-1864",
+  "slug": "duar-war-1864",
+  "kind": "event",
+  "title": "The Duar War",
+  "dzongkha": null,
+  "era": "V",
+  "start": "1864",
+  "end": "1865",
+  "datePrecision": "year",
+  "summary": "A war between Britain and Bhutan over the Duars (southern foothills) ended with the Treaty of Sinchula.",
+  "description": "Tension over the Duars region and diplomatic relations led to British military action in 1864–65. The war ended with the Treaty of Sinchula.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [
+   "evt-treaty-sinchula-1865"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-treaty-sinchula-1865",
+  "slug": "treaty-sinchula-1865",
+  "kind": "event",
+  "title": "Treaty of Sinchula",
+  "dzongkha": null,
+  "era": "V",
+  "start": "1865-11-11",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "The Treaty of Sinchula, signed in November 1865, ended the Duar War and ceded the Duars to British India in return for an annual payment.",
+  "description": "The treaty ended the Duar War between Britain and Bhutan. Under its terms Bhutan ceded the Duar territories and received an annual allowance from the British. Interpretations of its fairness differ.",
+  "classification": [
+   "historically-documented",
+   "academic-interpretation"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [
+   "evt-duar-war-1864"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-monarchy-established-1907",
+  "slug": "monarchy-established-1907",
+  "kind": "event",
+  "title": "Establishment of the hereditary monarchy",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1907-12-17",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "Ugyen Wangchuck was installed as the first Druk Gyalpo on 17 December 1907.",
+  "description": "In 1907 a gathering of clergy, officials and people's representatives installed Ugyen Wangchuck, then Trongsa Penlop, as hereditary monarch, ending the era of rule by successive Druk Desis.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-ugyen-wangchuck"
+  ],
+  "places": [
+   "plc-trongsa-dzong"
+  ],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-treaty-punakha-1910",
+  "slug": "treaty-punakha-1910",
+  "kind": "event",
+  "title": "Treaty of Punakha",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1910-01-08",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "The 1910 Treaty of Punakha amended the 1865 arrangement and gave Britain a role in guiding Bhutan's external relations.",
+  "description": "Signed in January 1910, the treaty revised the Treaty of Sinchula, increasing the subsidy and committing Britain not to interfere in internal administration while guiding Bhutan's external relations.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-ugyen-wangchuck"
+  ],
+  "places": [
+   "plc-punakha-dzong"
+  ],
+  "related": [
+   "evt-treaty-sinchula-1865"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-india-bhutan-treaty-1949",
+  "slug": "india-bhutan-treaty-1949",
+  "kind": "event",
+  "title": "Indo-Bhutan Treaty of Friendship",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1949-08-08",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "In August 1949 independent India and Bhutan signed a treaty of friendship.",
+  "description": "The 1949 treaty replaced earlier arrangements with British India. A revised treaty was later signed in 2007; that revision is not yet recorded here.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-wangchuck"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-national-assembly-1953",
+  "slug": "national-assembly-1953",
+  "kind": "event",
+  "title": "Establishment of the National Assembly",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1953",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "The National Assembly (Tshogdu) was established in 1953 under the Third Druk Gyalpo.",
+  "description": "The Third King created the National Assembly in 1953 as a step in Bhutan's political modernisation.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-dorji-wangchuck"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-un-membership-1971",
+  "slug": "un-membership-1971",
+  "kind": "event",
+  "title": "Bhutan joins the United Nations",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1971-09-21",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "Bhutan became a member of the United Nations on 21 September 1971.",
+  "description": "Bhutan's admission to the UN marked a significant step in its international engagement during the reign of the Third King.",
+  "classification": [
+   "historically-documented",
+   "primary-source-evidence"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-dorji-wangchuck"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-unmembers",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-fourth-king-abdication-2006",
+  "slug": "fourth-king-abdication-2006",
+  "kind": "event",
+  "title": "Abdication of the Fourth Druk Gyalpo",
+  "dzongkha": null,
+  "era": "VII",
+  "start": "2006-12-14",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "On 14 December 2006 Jigme Singye Wangchuck abdicated in favour of his son.",
+  "description": "The Fourth King's abdication preceded the 2008 adoption of the Constitution and the first national elections.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-singye-wangchuck",
+   "per-jigme-khesar-namgyel-wangchuck"
+  ],
+  "places": [],
+  "related": [
+   "evt-constitution-2008"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-constitution-2008",
+  "slug": "constitution-2008",
+  "kind": "event",
+  "title": "Adoption of the Constitution",
+  "dzongkha": null,
+  "era": "VII",
+  "start": "2008-07-18",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "The Constitution of the Kingdom of Bhutan was adopted on 18 July 2008, establishing a constitutional monarchy.",
+  "description": "The Constitution formalised parliamentary democracy with the Druk Gyalpo as head of state. It followed a drafting process led by the Fourth King and the Royal Government.",
+  "classification": [
+   "historically-documented",
+   "primary-source-evidence"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-singye-wangchuck"
+  ],
+  "places": [],
+  "related": [
+   "evt-fourth-king-abdication-2006"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-constitution2008",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-fifth-king-coronation-2008",
+  "slug": "fifth-king-coronation-2008",
+  "kind": "event",
+  "title": "Coronation of the Fifth Druk Gyalpo",
+  "dzongkha": null,
+  "era": "VII",
+  "start": "2008-11-06",
+  "end": null,
+  "datePrecision": "day",
+  "summary": "Jigme Khesar Namgyel Wangchuck was crowned on 6 November 2008.",
+  "description": "The coronation took place in Thimphu after the 2008 constitutional transition.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-khesar-namgyel-wangchuck"
+  ],
+  "places": [],
+  "related": [
+   "evt-constitution-2008"
+  ],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ }
+]

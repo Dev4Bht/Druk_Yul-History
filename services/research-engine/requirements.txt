@@ -1,0 +1,7 @@
+# Optional heavy dependencies; core (safe_fetch, dates, claims) is stdlib-only and tested without them.
+beautifulsoup4
+trafilatura
+pymupdf
+scrapy
+pytesseract
+fastapi

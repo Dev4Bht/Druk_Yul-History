@@ -1,0 +1,13 @@
+{
+  "name": "druk-yul",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "pnpm --filter @druk-yul/web dev",
+    "build": "pnpm --filter @druk-yul/web build",
+    "test": "pnpm -r --if-present test",
+    "validate:content": "pnpm --filter @druk-yul/historical-schema validate",
+    "research:test": "cd services/research-engine && PYTHONPATH=. python3 -m unittest discover -s tests -t . -v"
+  }
+}

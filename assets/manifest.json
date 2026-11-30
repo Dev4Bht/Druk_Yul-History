@@ -1,0 +1,282 @@
+[
+ {
+  "path": "assets/svg/backgrounds/cloud-scroll.svg",
+  "group": "backgrounds",
+  "bytes": 606,
+  "sha256": "3941f7f6291375dffba8fa750eb6c3b7c3382977fc77968d302a3ba347857d8f",
+  "subject": "Background / motif",
+  "accuracy": "Generic stylised background; not a documented Bhutanese pattern until a reviewer confirms.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/backgrounds/dzong-silhouette.svg",
+  "group": "backgrounds",
+  "bytes": 1249,
+  "sha256": "a32d39978df912ab7c2f9113021e45fe1e202f68117121aa54b25eb3567e2b76",
+  "subject": "Background / motif",
+  "accuracy": "Generic stylised background; not a documented Bhutanese pattern until a reviewer confirms.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/backgrounds/golden-lattice.svg",
+  "group": "backgrounds",
+  "bytes": 469,
+  "sha256": "5f7cb437bbae2666fdda2005ccb650fa8128d06debdaa90f6d63029c377b98cd",
+  "subject": "Background / motif",
+  "accuracy": "Generic stylised background; not a documented Bhutanese pattern until a reviewer confirms.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/backgrounds/himalayan-dawn.svg",
+  "group": "backgrounds",
+  "bytes": 614,
+  "sha256": "ab2e8e9c77ef1e38efac35b9ce947e55c9e390dcab5567c5516916abdc339b23",
+  "subject": "Background / motif",
+  "accuracy": "Generic stylised background; not a documented Bhutanese pattern until a reviewer confirms.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/backgrounds/prayer-flag-sky.svg",
+  "group": "backgrounds",
+  "bytes": 3149,
+  "sha256": "8e3d75c4062fc47f26daf6219682dbb01c5b2b99d56780d16dd6d99f39187a20",
+  "subject": "Background / motif",
+  "accuracy": "Generic stylised background; not a documented Bhutanese pattern until a reviewer confirms.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/backgrounds/textile-diamond.svg",
+  "group": "backgrounds",
+  "bytes": 612,
+  "sha256": "c0405b279e2c86f64d4883162e5691efc4e9b74b44538079b349d7901a625d3b",
+  "subject": "Background / motif",
+  "accuracy": "Generic stylised background; not a documented Bhutanese pattern until a reviewer confirms.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dragons/druk-black-white.svg",
+  "group": "dragons",
+  "bytes": 58096,
+  "sha256": "3e7b2b1b948bed4222d8da9235aa3ae06658bd7bf31d4416d2deb166b8b66d27",
+  "subject": "Druk (Thunder Dragon)",
+  "accuracy": "Stylised illustration; not yet reviewed by a Bhutanese artist.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dragons/druk-gold.svg",
+  "group": "dragons",
+  "bytes": 58089,
+  "sha256": "843ec4293ccc8f9439f7e9602938579fde200b5a9aff162fd6cc4ad2cce09b5f",
+  "subject": "Druk (Thunder Dragon)",
+  "accuracy": "Stylised illustration; not yet reviewed by a Bhutanese artist.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dragons/druk-traditional.svg",
+  "group": "dragons",
+  "bytes": 58096,
+  "sha256": "0e2c340974a46edeb31a48f716a7546b957c5f2c9d6fcb92e3d61f8fe0a3f05b",
+  "subject": "Druk (Thunder Dragon)",
+  "accuracy": "Stylised illustration; not yet reviewed by a Bhutanese artist.",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs/jakar-dzong.svg",
+  "group": "dzongs",
+  "bytes": 8541,
+  "sha256": "c535bb8fda1138c3ed22cf2bb90ab3ba149435bba313559978a695d761916486",
+  "subject": "Dzong facade (colour)",
+  "accuracy": "Stylised facade/massing study from public visual references; not an exact tracing or surveyed elevation (source README).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs/punakha-dzong.svg",
+  "group": "dzongs",
+  "bytes": 15532,
+  "sha256": "03f4c3a4036ce0dc7ce17fb8c4bfa2b160e259be8dfb293b53148cb0cb0c8791",
+  "subject": "Dzong facade (colour)",
+  "accuracy": "Stylised facade/massing study from public visual references; not an exact tracing or surveyed elevation (source README).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs/rinpung-dzong.svg",
+  "group": "dzongs",
+  "bytes": 3983,
+  "sha256": "de933db2d213a6429ccfe0fd48513492b858a2e49961a9a0a797fbd3c6c260f4",
+  "subject": "Dzong facade (colour)",
+  "accuracy": "Stylised facade/massing study from public visual references; not an exact tracing or surveyed elevation (source README).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs/simtokha-dzong.svg",
+  "group": "dzongs",
+  "bytes": 4049,
+  "sha256": "e83cc7895e9533f467989c7ef643bfd0d8c68cdf85db6db087b59fa130bf0b78",
+  "subject": "Dzong facade (colour)",
+  "accuracy": "Stylised facade/massing study from public visual references; not an exact tracing or surveyed elevation (source README).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs/tashichho-dzong.svg",
+  "group": "dzongs",
+  "bytes": 14415,
+  "sha256": "d55ff2f34d3a44adfd8384b8c2418b715592b2a9431c026f0c40411c1b766c32",
+  "subject": "Dzong facade (colour)",
+  "accuracy": "Stylised facade/massing study from public visual references; not an exact tracing or surveyed elevation (source README).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs/trongsa-dzong.svg",
+  "group": "dzongs",
+  "bytes": 10978,
+  "sha256": "51ddedb7b0f7f1b0b7f95137e443d3b92a03490a10c00a36cc956e25956cb3b1",
+  "subject": "Dzong facade (colour)",
+  "accuracy": "Stylised facade/massing study from public visual references; not an exact tracing or surveyed elevation (source README).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/gasa.svg",
+  "group": "dzongs-bw",
+  "bytes": 23703,
+  "sha256": "178b45112d991da17962ad4d5c68c66aaaceb85b1172a119f5e3ed12554fa48c",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/jakar.svg",
+  "group": "dzongs-bw",
+  "bytes": 32306,
+  "sha256": "9cc7961cc3195a581465c188ada5800e430d9ec62377f6e8227eb8452200d0d4",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/lhuentse.svg",
+  "group": "dzongs-bw",
+  "bytes": 45537,
+  "sha256": "d1e0f87ac909e839c3e52cd93f581f371040cc65a56f22e8b657edad41b05388",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/pemagatshel.svg",
+  "group": "dzongs-bw",
+  "bytes": 49859,
+  "sha256": "d7e63aa3b99eb68f5fc7be2c36d322d75cb83196e888d0c0f9c986ee1c07d998",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/punakha.svg",
+  "group": "dzongs-bw",
+  "bytes": 72645,
+  "sha256": "8e2d10fc8722f0181ba3448c68ac19086f303dd69da2fea8400b6a415a551f83",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/rinpung.svg",
+  "group": "dzongs-bw",
+  "bytes": 40147,
+  "sha256": "9ab854594fcc8ec37efe23ce3f7f915982affdc9c06d0dd05fbb0ecd227a8300",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/samdrup-jongkhar.svg",
+  "group": "dzongs-bw",
+  "bytes": 47885,
+  "sha256": "3af38920cc491993f35aead5d20f180942df18f1fd622518df4c494c54bfae7e",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/samtse-administration.svg",
+  "group": "dzongs-bw",
+  "bytes": 37571,
+  "sha256": "fb331866e4690fc66ac3c96cf7186749c7db65004439ebaf90ef7c16e2f96de1",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/tashichho.svg",
+  "group": "dzongs-bw",
+  "bytes": 66228,
+  "sha256": "6df5b77ab1615adcd9a7c104a0df5d8691df8935486f1b910e801ea2f5dfd656",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/trashigang.svg",
+  "group": "dzongs-bw",
+  "bytes": 48811,
+  "sha256": "7a22e7ffbb5080f12f5574052e8505122b0f23eac6172a6b801dc9aa7456ae30",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/trashiyangtse.svg",
+  "group": "dzongs-bw",
+  "bytes": 41858,
+  "sha256": "071972d6d27902d40ed9b191bdfbad50b76124427d208ed3b7251d842546c210",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/trongsa.svg",
+  "group": "dzongs-bw",
+  "bytes": 52165,
+  "sha256": "cd47e5189714e1bb94b95f2745c59081904fc81d4ea2454951ae6db94867e473",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ },
+ {
+  "path": "assets/svg/dzongs-bw/wangdue-phodrang.svg",
+  "group": "dzongs-bw",
+  "bytes": 48898,
+  "sha256": "418b0921be9a0544cabd5e59b8b4a58974fe3dbf052d569c67d17cfeb0af1602",
+  "subject": "Dzong study (black & white)",
+  "accuracy": "Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa).",
+  "licence": "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED",
+  "status": "provisional-pending-review"
+ }
+]
