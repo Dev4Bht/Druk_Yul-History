@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import { isMonochromeEra } from "@druk-yul/design-system";
 import { getContent } from "@/lib/content";
 import { PageHero, Reveal } from "@/components/story";
-import Plate, { DZONG_ART, ART_CAPTION } from "@/components/Plate";
+import PhotoFigure from "@/components/PhotoFigure";
+import { photoForPlace } from "@/lib/photos";
 import { ClassBadges, StatusBadge } from "@/components/Badges";
 const ERA_IDX: Record<string, number> = { I: 0, II: 1, III: 2, IV: 3, V: 4, VI: 5, VII: 6, VIII: 7, IX: 8 };
 export function generateStaticParams() { return getContent().events.map((e) => ({ slug: e.slug })); }
@@ -16,7 +17,7 @@ export default async function Record({ params }: { params: Promise<{ slug: strin
     <PageHero kicker={`${e.start}${e.end ? `–${e.end}` : ""} · Era ${e.era} · ${e.datePrecision}`} title={e.title} lead={e.summary}>
       <div className="mt-6 space-y-1"><ClassBadges list={e.classification} /><StatusBadge s={e.editorialStatus} /></div></PageHero>
     <article className="px-[7vw] pb-28 max-w-4xl space-y-8">
-      {places.filter((p) => DZONG_ART[p.slug]).slice(0, 1).map((p) => <Reveal key={p.id}><Plate src={DZONG_ART[p.slug]} alt={`Illustration of ${p.name}`} caption={`${p.name}. ${ART_CAPTION}`} /></Reveal>)}
+      {places.filter((p) => photoForPlace(p.slug)).slice(0, 1).map((p) => <Reveal key={p.id}><PhotoFigure photo={photoForPlace(p.slug)!} alt={`${p.name}, present-day photograph`} className="max-w-2xl" /></Reveal>)}
       <Reveal className="panel"><p className="text-lg">{e.description}</p>
         {e.disputeNote && <p className="mt-4 border border-[color:var(--rule-strong)] p-3"><strong>Dispute note:</strong> {e.disputeNote}</p>}</Reveal>
       <Reveal className="panel"><dl className="grid grid-cols-[10rem_1fr] gap-y-2">

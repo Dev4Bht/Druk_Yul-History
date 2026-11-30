@@ -102,7 +102,7 @@ Photographs: `python3 -I scripts/sync_photos.py` copies credited files to `apps/
 
 **Not done:**
 - **History content:** all records draft; Eras I, III, VIII, IX have none; contested modern topics not yet covered; no district histories; no verified page refs; no Dzongkha reviewer.
-- **Imagery:** supplied SVG artwork (author/licence unconfirmed) and the supplied Druk illustration were **removed from the journey/opening at the owner's request**; photographs are partial (rate-limited downloads).
+- **Imagery:** supplied SVG artwork (author/licence unconfirmed) and the supplied Druk illustration were **removed from the journey/opening at the owner's request**; the site now shows **real credited photographs only** (54 from Wikimedia Commons; districts without a photo are text-only, no placeholders). The supplied SVG dzong studies are no longer displayed.
 - **Museum:** 3 of ~22 exhibits; models are generic massing, not surveyed reconstructions; no GLB/Meshopt/KTX2 pipeline.
 - **Search:** interim keyword search only — Postgres FTS/trigram/pgvector and Dzongkha tokenisation not built. **AI guide** ("The Druk Archivist") not built.
 - **Journey polish:** performance not measured on real GPUs/phones; audio basic; some eras landscape-only.

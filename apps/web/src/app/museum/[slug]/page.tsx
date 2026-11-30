@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EXHIBITS, exhibitBySlug, ACCURACY, CREDITS } from "@/lib/museum";
 import { getContent } from "@/lib/content";
+import PhotoFigure from "@/components/PhotoFigure";
+import { photoForPlace } from "@/lib/photos";
 import ViewerLoader from "@/components/museum/ViewerLoader";
 import { PageHero, Reveal } from "@/components/story";
 import { ClassBadges, StatusBadge } from "@/components/Badges";
@@ -13,7 +15,7 @@ export default async function Exhibit({ params }: { params: Promise<{ slug: stri
   const srcIds = [...new Set([...place.citations, ...events.flatMap((e) => e.citations)].map((x) => x.sourceId))];
   return (<>
     <PageHero kicker={`Exhibit · ${ex.location}`} title={ex.name} lead="Drag to rotate, scroll to zoom, tap the i markers. A provisional model — not measured, not a reconstruction." />
-    <article className="px-[7vw] pb-28 max-w-5xl"><Reveal><ViewerLoader exhibit={ex} /></Reveal>
+    <article className="px-[7vw] pb-28 max-w-5xl">{(() => { const ph = photoForPlace(ex.slug); return ph ? <Reveal><PhotoFigure photo={ph} alt={`${ex.name}, present-day photograph`} className="mb-10" /></Reveal> : null; })()}<Reveal><ViewerLoader exhibit={ex} /></Reveal>
     <Reveal stagger={0.08} className="grid md:grid-cols-2 gap-6 mt-10">
       <section className="panel"><h2 className="font-display text-3xl">Historical background</h2><p className="mt-2">{place.summary}</p><div className="mt-2"><ClassBadges list={place.classification} /><StatusBadge s={place.editorialStatus} /></div></section>
       <section className="panel"><h2 className="font-display text-3xl">Location</h2><p className="mt-2">{ex.location} dzongkhag. {ex.locationNote}</p>

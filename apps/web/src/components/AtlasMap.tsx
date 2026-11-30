@@ -52,7 +52,7 @@ export default function AtlasMap({ places }: { places: AtlasPlace[] }) {
     <div className="my-4"><label htmlFor="yr" className="label">Time slider — places shown if first referenced in a record on or before <strong>{year}</strong></label>
       <input id="yr" type="range" min={600} max={2010} step={1} value={year} onChange={(e) => setYear(+e.target.value)} className="w-full accent-[#F4C430]" /></div>
     {sel && <aside className="border border-gold/60 p-4 my-4" aria-live="polite"><h3 className="font-display text-2xl">{sel.name}</h3>
-      <p className="label">{sel.type} · {sel.lat.toFixed(3)}, {sel.lon.toFixed(3)} (approx.)</p>{ART[sel.slug] && <img src={ART[sel.slug]} alt={`Illustration of ${sel.name}`} className="max-w-sm w-full my-2" />}<p>{sel.summary}</p>
+      <p className="label">{sel.type} · {sel.lat.toFixed(3)}, {sel.lon.toFixed(3)} (approx.)</p><p>{sel.summary}</p>
       {sel.earliestSlug && <p>Earliest linked record: <a className="link" href={`/archive/${sel.earliestSlug}`}>{sel.earliestTitle}</a> ({sel.earliest})</p>}</aside>}
   </div>);
 }

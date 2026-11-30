@@ -12,7 +12,6 @@ export default function ViewerLoader({ exhibit }: { exhibit: Exhibit }) {
     setOk(gl2 && !lite && (navigator as any).connection?.saveData !== true);
   }, []);
   if (ok === null) return <p className="italic p-6">Preparing viewer…</p>;
-  if (!ok) return (<figure className="border border-rule p-4"><img src={exhibit.art} alt={`Stylised study of ${exhibit.name}`} className="w-full" />
-    <figcaption className="text-sm italic mt-2">3D view unavailable (no WebGL2, Lite profile or data-saver). Showing the 2D study instead.</figcaption></figure>);
+  if (!ok) return (<p className="border border-rule p-4 italic text-sm">3D view unavailable (no WebGL2, Lite profile or data-saver). The details below remain available.</p>);
   return <Viewer3D exhibit={exhibit} />;
 }

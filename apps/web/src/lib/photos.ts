@@ -15,3 +15,10 @@ export function photoForEra(key: string): (Photo & { caption: string }) | null {
   return null;
 }
 export const resetPhotoPicks = () => used.clear();
+
+/** Commons category per dzongkhag (only districts that have a credited local photo get an image; others stay text-only). */
+const DZ_CATEGORY: Record<string, string> = { bumthang: "Jakar Dzong", gasa: "Gasa Dzong", lhuentse: "Lhuntse Dzong", paro: "Rinpung Dzong", punakha: "Punakha Dzong", thimphu: "Tashichho Dzong", trashigang: "Trashigang Dzong", trongsa: "Trongsa Dzong", "wangdue-phodrang": "Wangdue Phodrang Dzong" };
+const PLACE_CATEGORY: Record<string, string> = { "punakha-dzong": "Punakha Dzong", "trongsa-dzong": "Trongsa Dzong", "simtokha-dzong": "Simtokha Dzong", "jakar-dzong": "Jakar Dzong", "tashichho-dzong": "Tashichho Dzong", "rinpung-dzong": "Rinpung Dzong" };
+const best = (c?: string) => (c ? all.filter((x) => x.category === c).sort((a, b) => b.width * b.height - a.width * a.height)[0] ?? null : null);
+export const photoForDzongkhag = (slug: string) => best(DZ_CATEGORY[slug]);
+export const photoForPlace = (slug: string) => best(PLACE_CATEGORY[slug]);
