@@ -79,7 +79,7 @@ export default function ImmersiveJourney({ eras, fallback }: { eras: JourneyEra[
         <div ref={cursor} aria-hidden className="pointer-events-none fixed left-0 top-0 z-20 w-40 h-40 rounded-full mix-blend-screen max-md:hidden" style={{ background: "radial-gradient(circle, rgba(244,196,48,.22) 0%, rgba(244,196,48,0) 65%)" }} />
         <nav aria-label="Eras" className="absolute right-4 top-1/2 -translate-y-1/2 flex flex-col gap-1.5 z-10 max-md:right-auto max-md:left-1/2 max-md:-translate-x-1/2 max-md:top-auto max-md:bottom-14 max-md:translate-y-0 max-md:flex-row max-md:gap-1">
           {eras.map((e, i) => <button key={e.key} ref={(el) => { railDots.current[i] = el; }} onClick={() => goTo(i)} aria-label={`Go to Era ${e.key}: ${e.title}`}
-            className="font-display text-sm w-8 h-8 max-md:w-7 max-md:h-7 max-md:text-[10px] border border-[#C5A059]/60 text-[#F2E8D5] data-[active=true]:bg-[#F2E8D5] data-[active=true]:text-[#191612]">{e.key}</button>)}
+            className="font-display text-sm w-8 h-8 max-md:w-9 max-md:h-9 max-md:text-[11px] border border-[#C5A059]/60 text-[#F2E8D5] data-[active=true]:bg-[#F2E8D5] data-[active=true]:text-[#191612]">{e.key}</button>)}
         </nav>
         <p aria-hidden className="absolute bottom-5 left-1/2 -translate-x-1/2 max-md:hidden label !text-[#F2E8D5]/80 animate-pulse">Scroll to fly through time · move the cursor to stir the land</p>
         <div className="absolute bottom-4 right-5 flex flex-wrap items-center gap-3 text-xs z-10">
