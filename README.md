@@ -17,7 +17,7 @@ A living digital museum of Bhutanese history: an immersive scroll-driven WebGL j
 | Immersive journey | `/journey` | Real WebGL (three + R3F + GLSL): fly down a procedural Himalayan valley on scroll; particle terrain, river, sky, mist, bloom/grain/chromatic aberration; framed credited photographs; Eras I–V black-and-white, colour from Era VI |
 | Journey as text | `/journey/contents`, `/journey/[era]` | Readable, server-rendered fallback and chapter pages |
 | Timeline | `/timeline` | Dated records with precision shown |
-| Archive | `/archive`, `/archive/[slug]` | 15 events, 10 people, 6 places, 14 sources; interim keyword search |
+| Archive | `/archive`, `/archive/[slug]` | 27 events, 10 people, 6 places, 14 sources; interim keyword search |
 | Atlas | `/atlas` | MapLibre; 20 present-day dzongkhags (Natural Earth, public domain); time slider; no historical borders drawn |
 | Dzongkhags | `/dzongkhags`, `/dzongkhags/[slug]` | 20 districts; principal dzong + study where one exists; histories **not yet researched** |
 | Museum | `/museum`, `/museum/[slug]` | 3 provisional parametric dzong models (generic massing — **not measured**) |

@@ -1,0 +1,452 @@
+[
+ {
+  "id": "evt-phajo-drugom-zhigpo-13th-century",
+  "slug": "phajo-drugom-zhigpo-13th-century",
+  "kind": "event",
+  "title": "Phajo Drugom Zhigpo brings the Drukpa Kagyu teachings to western Bhutan",
+  "dzongkha": null,
+  "era": "III",
+  "start": "1200",
+  "end": null,
+  "datePrecision": "century",
+  "summary": "Traditional accounts place the Tibetan lama Phajo Drugom Zhigpo in western Bhutan in the thirteenth century, where he established the Drukpa Kagyu school.",
+  "description": "Later Bhutanese religious histories describe Phajo Drugom Zhigpo travelling from Tibet to the Paro and Thimphu valleys and founding lineages there. The thirteenth-century setting is the conventional dating; exact years vary between accounts and have not been verified here.",
+  "classification": [
+   "religious-tradition",
+   "academic-interpretation"
+  ],
+  "disputeNote": "Exact dates differ between traditional accounts; only the century is stated.",
+  "people": [
+   "per-phajo-drugom-zhigpo"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-pema-lingpa-1450-1521",
+  "slug": "pema-lingpa-1450-1521",
+  "kind": "event",
+  "title": "Lifetime of the treasure-revealer Pema Lingpa",
+  "dzongkha": null,
+  "era": "III",
+  "start": "1450",
+  "end": "1521",
+  "datePrecision": "year",
+  "summary": "Pema Lingpa, a revered Bhutanese treasure-revealer (terton) from Bumthang, is traditionally dated 1450–1521.",
+  "description": "Pema Lingpa is remembered for revealing religious teachings and for lineages that remain important in central and eastern Bhutan. The years 1450–1521 are the conventional dates; they come from traditional biographies and should be checked against specialist scholarship.",
+  "classification": [
+   "religious-tradition",
+   "academic-interpretation"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-pema-lingpa"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-zhabdrung-retreat-1651",
+  "slug": "zhabdrung-retreat-1651",
+  "kind": "event",
+  "title": "Zhabdrung enters retreat; his death is kept private",
+  "dzongkha": null,
+  "era": "V",
+  "start": "1651",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "In 1651 Zhabdrung Ngawang Namgyal is traditionally said to have entered a retreat, with his passing concealed for decades.",
+  "description": "Bhutanese tradition holds that Zhabdrung’s death was not announced publicly for many years, while state administration continued through the dual system. The length of the concealment and its details vary between sources and are not verified here.",
+  "classification": [
+   "religious-tradition",
+   "academic-interpretation"
+  ],
+  "disputeNote": "The duration and details of the concealment differ between accounts.",
+  "people": [
+   "per-zhabdrung-ngawang-namgyal"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-bogle-mission-1774",
+  "slug": "bogle-mission-1774",
+  "kind": "event",
+  "title": "British East India Company mission under George Bogle",
+  "dzongkha": null,
+  "era": "V",
+  "start": "1774",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "In 1774 an East India Company mission led by George Bogle travelled through Bhutan to Tibet after a peace agreement ending conflict over Cooch Behar.",
+  "description": "This is among the earliest documented contacts between Bhutan and British India. The mission is recorded in British accounts; Bhutanese-side sources should be sought to balance them.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-aris1979",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-third-king-accession-1952",
+  "slug": "third-king-accession-1952",
+  "kind": "event",
+  "title": "Accession of the Third Druk Gyalpo, Jigme Dorji Wangchuck",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1952",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "Jigme Dorji Wangchuck succeeded his father as King of Bhutan in 1952.",
+  "description": "The Third King is widely associated with the early modernisation of Bhutan, including the establishment of the National Assembly in 1953. The exact day has not been verified in this draft.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-dorji-wangchuck"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-first-five-year-plan-1961",
+  "slug": "first-five-year-plan-1961",
+  "kind": "event",
+  "title": "Bhutan’s first Five-Year Plan",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1961",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "Planned national development began with Bhutan’s first Five-Year Plan in 1961.",
+  "description": "The plan marked the start of organised road-building, schools and health services. The scope of the first plan should be verified against official planning records.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-fourth-king-accession-1972",
+  "slug": "fourth-king-accession-1972",
+  "kind": "event",
+  "title": "Accession of the Fourth Druk Gyalpo, Jigme Singye Wangchuck",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1972",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "Jigme Singye Wangchuck became King of Bhutan in 1972 at a young age.",
+  "description": "The reign of the Fourth King is closely linked with the idea of Gross National Happiness and with the later move to constitutional monarchy. The exact accession date is not verified in this draft.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-singye-wangchuck"
+  ],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-tourism-opens-1974",
+  "slug": "tourism-opens-1974",
+  "kind": "event",
+  "title": "Bhutan opens to tourism",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1974",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "Bhutan began admitting foreign tourists in 1974.",
+  "description": "Tourism has since been regulated by the state with an emphasis on limiting numbers and impact. Details of the policy over time should be verified.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-television-internet-1999",
+  "slug": "television-internet-1999",
+  "kind": "event",
+  "title": "Television and the internet are introduced",
+  "dzongkha": null,
+  "era": "VI",
+  "start": "1999",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "Television broadcasting and public internet access were introduced in Bhutan in 1999.",
+  "description": "The introduction is commonly dated to 1999, the year of the Silver Jubilee of the Fourth King’s reign. Month and details are not verified here.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-india-treaty-revised-2007",
+  "slug": "india-treaty-revised-2007",
+  "kind": "event",
+  "title": "Revision of the Treaty of Friendship with India",
+  "dzongkha": null,
+  "era": "VII",
+  "start": "2007",
+  "end": null,
+  "datePrecision": "year",
+  "summary": "The 1949 Treaty of Friendship between Bhutan and India was revised in 2007.",
+  "description": "The revised treaty is widely described as strengthening Bhutan’s role in conducting its own foreign relations. The text and its exact provisions should be read from the treaty itself.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-first-national-elections-2008",
+  "slug": "first-national-elections-2008",
+  "kind": "event",
+  "title": "First parliamentary elections",
+  "dzongkha": null,
+  "era": "VII",
+  "start": "2008-03",
+  "end": null,
+  "datePrecision": "month",
+  "summary": "Bhutan held its first elections to a new National Assembly in March 2008, following the adoption of democratic governance.",
+  "description": "These elections began parliamentary democracy under the Constitution. Official election records should be cited when this record is reviewed.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [],
+  "places": [],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   },
+   {
+    "sourceId": "src-constitution2008",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ },
+ {
+  "id": "evt-royal-wedding-2011",
+  "slug": "royal-wedding-2011",
+  "kind": "event",
+  "title": "Royal wedding of the Fifth Druk Gyalpo",
+  "dzongkha": null,
+  "era": "VII",
+  "start": "2011-10",
+  "end": null,
+  "datePrecision": "month",
+  "summary": "King Jigme Khesar Namgyel Wangchuck married Jetsun Pema in October 2011 at Punakha Dzong.",
+  "description": "The wedding took place at Punakha Dzong and was widely reported. The exact date should be confirmed against official or contemporary sources.",
+  "classification": [
+   "historically-documented"
+  ],
+  "disputeNote": null,
+  "people": [
+   "per-jigme-khesar-namgyel-wangchuck"
+  ],
+  "places": [
+   "plc-punakha-dzong"
+  ],
+  "related": [],
+  "citations": [
+   {
+    "sourceId": "src-phuntsho2013",
+    "pages": null,
+    "url": null
+   }
+  ],
+  "licence": {
+   "holder": "project",
+   "licence": "own-summary",
+   "reproduction": "full"
+  },
+  "editorialStatus": "draft",
+  "lastVerified": null
+ }
+]
