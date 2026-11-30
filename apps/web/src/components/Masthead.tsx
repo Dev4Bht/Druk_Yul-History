@@ -15,7 +15,7 @@ export default function Masthead() {
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (open) {
       document.body.style.overflow = "hidden"; was.current = true;
-      if (!calm) gsap.fromTo(m.querySelectorAll("[data-m]"), { yPercent: 60, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.8, ease: "power4.out", stagger: 0.05 });
+      gsap.fromTo(m.querySelectorAll("[data-m]"), { yPercent: calm ? 0 : 60, opacity: 0 }, { yPercent: 0, opacity: 1, duration: calm ? 0.4 : 0.8, ease: "power4.out", stagger: 0.05 });
       m.querySelector<HTMLElement>("a")?.focus();
     } else { document.body.style.overflow = ""; if (was.current) { was.current = false; btn.current?.focus(); } }
     if (!open) return;

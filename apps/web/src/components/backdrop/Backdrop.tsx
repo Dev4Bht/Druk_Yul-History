@@ -30,7 +30,7 @@ export default function Backdrop() {
       const now = performance.now(); if (small && now - last < 33) return; last = now;
       const sy = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight);
       mouse.x += (mouse.tx - mouse.x) * 0.06; mouse.y += (mouse.ty - mouse.y) * 0.06;
-      U.uTime.value = still ? 4 : (performance.now() - t0) / 1000; U.uScroll.value += (sy - U.uScroll.value) * 0.08; U.uSat.value += (vibe.sat - U.uSat.value) * 0.06; U.uMouse.value.set(mouse.x, mouse.y);
+      U.uTime.value = ((performance.now() - t0) / 1000) * (still ? 0.35 : 1); // reduce-motion: keep a gentle drift, never freeze U.uScroll.value += (sy - U.uScroll.value) * 0.08; U.uSat.value += (vibe.sat - U.uSat.value) * 0.06; U.uMouse.value.set(mouse.x, mouse.y);
       r.render(scene, cam);
     };
     loop(); const vis = () => { on = !document.hidden; }; document.addEventListener("visibilitychange", vis);
@@ -41,6 +41,6 @@ export default function Backdrop() {
   return (<>
     <canvas ref={cv} aria-hidden className="fixed inset-0 -z-20 w-full h-full transition-opacity duration-500" style={{ opacity: 0, display: kind ? "block" : "none" }} />
     {kind && mode === "reading" && <div aria-hidden className="fixed inset-0 -z-20" style={{ background: "radial-gradient(ellipse at 70% 20%, #1c2336 0%, #07070a 70%)" }} />}
-    {kind && <div aria-hidden className="fixed inset-0 -z-10 pointer-events-none" style={{ background: "linear-gradient(180deg, rgba(5,5,8,.38), rgba(5,5,8,.62))" }} />}
+    {kind && <div aria-hidden className="fixed inset-0 -z-10 pointer-events-none" style={{ background: "linear-gradient(180deg, rgba(5,5,8,.26), rgba(5,5,8,.5))" }} />}
   </>);
 }
