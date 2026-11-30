@@ -35,7 +35,7 @@ export default function OpeningScene() {
   useEffect(() => {
     if (!ready || skipped) return;
     let raf = 0, start = performance.now();
-    /* 2x speed: the sunrise plays in ~7s so the title is on screen within ~1.5s */ const loop = (now: number) => { const el = ((now - start) / 1000) * 2; setT(Math.min(el, DURATION)); if (el < DURATION) raf = requestAnimationFrame(loop); else finish(); };
+    /* 1.6x speed: sky, mountains, sun, then title (~3s in) */ const loop = (now: number) => { const el = ((now - start) / 1000) * 1.6; setT(Math.min(el, DURATION)); if (el < DURATION) raf = requestAnimationFrame(loop); else finish(); };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
   }, [ready, skipped]);
@@ -94,7 +94,7 @@ export default function OpeningScene() {
   }
   useEffect(() => () => { audio.current?.ctx.close(); }, []);
 
-  const titleIn = seg(t, 2.2, 4.6), dzongIn = 0; // title appears by ~6s so visitors never stare at a bare sky
+  const titleIn = seg(t, 5.2, 7.6), dzongIn = 0; // title arrives with the sun, not before it
   // Dragon: sweeps in large, then settles small in the upper right so it never covers the title.
   const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
   const dragonIn = skipped ? 1 : seg(t, 7.5, 10.5), settle = skipped ? 1 : seg(t, 10.8, 13);
