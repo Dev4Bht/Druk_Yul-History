@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useWorldMode } from "@/lib/world";
 
 const DURATION = 14; // seconds; see docs/ANIMATION_STORYBOARD.md
 const ease = (x: number) => x * x * (3 - 2 * x);
@@ -21,7 +22,7 @@ export default function OpeningScene() {
   const [sound, setSound] = useState(false);
   const audio = useRef<{ ctx: AudioContext; gain: GainNode } | null>(null);
   const [ready, setReady] = useState(false);
-  const reduced = useRef(false);
+  const reduced = useRef(false), wm = useWorldMode(), live3d = wm === "immersive";
 
   useEffect(() => {
     reduced.current = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -51,7 +52,7 @@ export default function OpeningScene() {
 
   // draw
   useEffect(() => {
-    const c = canvas.current; if (!c) return; const ctx = c.getContext("2d"); if (!ctx) return;
+    const c = canvas.current; if (!c || live3d) return; const ctx = c.getContext("2d"); if (!ctx) return;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const w = (c.width = c.clientWidth * dpr), h = (c.height = c.clientHeight * dpr);
     const tt = t;
@@ -85,7 +86,7 @@ export default function OpeningScene() {
         ctx.fillStyle = mg; ctx.fillRect(-r, -r, r * 2, r * 2); ctx.restore();
       }
     });
-  }, [t, skipped]);
+  }, [t, skipped, live3d]);
 
   function toggleSound() {
     if (!audio.current) {
@@ -100,14 +101,15 @@ export default function OpeningScene() {
   }
   useEffect(() => () => { audio.current?.ctx.close(); }, []);
 
-  const titleIn = seg(t, 5.2, 7.6), dzongIn = 0; // title arrives with the sun, not before it
+  const titleIn = live3d ? seg(t, 2.4, 5) : seg(t, 5.2, 7.6), dzongIn = 0; // title arrives with the sun, not before it
   // Dragon: sweeps in large, then settles small in the upper right so it never covers the title.
   const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
   const dragonIn = skipped ? 1 : seg(t, 7.5, 10.5), settle = skipped ? 1 : seg(t, 10.8, 13);
   const dragonX = skipped ? 0 : (1 - dragonIn) * -30;
   return (
-    <section className="stage relative h-svh overflow-hidden bg-bg text-fg" aria-label="Opening">
-      <canvas ref={canvas} className="absolute inset-0 w-full h-full" role="img" aria-label="Animated Himalayan sunrise with layered mountains, mist and a distant dzong" />
+    <section className={`stage relative h-svh overflow-hidden text-fg ${live3d ? "" : "bg-bg"}`} aria-label="Opening">
+      {live3d && <div aria-hidden className="absolute inset-0 pointer-events-none" style={{ background: "linear-gradient(180deg, rgba(5,5,8,.15) 0%, rgba(5,5,8,.05) 35%, rgba(5,5,8,.72) 100%)" }} />}
+      <canvas ref={canvas} style={{ display: live3d ? "none" : "block" }} className="absolute inset-0 w-full h-full" role="img" aria-label="Animated Himalayan sunrise with layered mountains, mist and a distant dzong" />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <div className="absolute inset-0 flex flex-col items-center justify-end pb-[10svh] px-6 text-center" style={{ opacity: titleIn }}>
         <h1 className="font-display text-6xl md:text-8xl tracking-[0.25em] font-semibold">DRUK YUL</h1>
@@ -124,6 +126,7 @@ export default function OpeningScene() {
         <button onClick={toggleSound} aria-pressed={sound} className="px-3 py-1 text-sm bg-black/50 shadow-[inset_0_0_0_1px_rgba(197,160,89,.7)]">Sound: {sound ? "on" : "off"}</button>
         {t < DURATION && <button onClick={skip} className="px-3 py-1 text-sm bg-black/50 shadow-[inset_0_0_0_1px_rgba(197,160,89,.7)]">Skip intro</button>}
       </div>
+      {live3d && <p aria-hidden className="absolute bottom-5 left-1/2 -translate-x-1/2 label !text-fg/60 animate-[introIn_1.6s_4.5s_both]">Move your cursor to stir the land</p>}
       <div aria-hidden className="absolute inset-4 pointer-events-none shadow-[inset_0_0_0_1px_rgba(197,160,89,.6)]" />
       
     </section>

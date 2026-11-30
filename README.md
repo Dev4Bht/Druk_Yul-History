@@ -13,7 +13,7 @@ A living digital museum of Bhutanese history: an immersive scroll-driven WebGL j
 | Area | Route | State |
 |---|---|---|
 | Page worlds | every page except `/` and `/journey` | Each page has its own full-screen shader world (not one shared scene): Archive = drifting manuscript folios, Timeline = falling years, Atlas = living contour map, Museum = spotlight stage, Districts = prayer-flag winds, Sources = constellation network, Methodology = marbled ink, About/chapters = dawn above clouds, Contribute = butter-lamp light. Scroll-revealed storytelling, masked titles, counters, full-screen menu, page transitions |
-| Opening cinematic | `/` | Canvas2D sunrise over layered mountains, dzong silhouette, title lockup; skippable, remembered, reduced-motion safe |
+| Opening cinematic | `/` | The 3D valley flown automatically (slow glide, then endless drift, cursor stirs the land) with the title lockup; plays every visit; Canvas2D sunrise fallback when WebGL/3D is off; reduced-motion safe |
 | Immersive journey | `/journey` | Real WebGL (three + R3F + GLSL): fly down a procedural Himalayan valley on scroll; particle terrain, river, sky, mist, bloom/grain/chromatic aberration; framed credited photographs; Eras I–V black-and-white, colour from Era VI |
 | Journey as text | `/journey/contents`, `/journey/[era]` | Readable, server-rendered fallback and chapter pages |
 | Timeline | `/timeline` | Dated records with precision shown |
