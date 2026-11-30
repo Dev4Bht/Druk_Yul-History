@@ -103,7 +103,7 @@ export default function OpeningScene() {
     <section className="stage relative h-svh overflow-hidden bg-bg text-fg" aria-label="Opening">
       <canvas ref={canvas} className="absolute inset-0 w-full h-full" role="img" aria-label="Animated Himalayan sunrise with layered mountains, mist and a distant dzong" />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/art/dzongs/punakha-dzong.svg" alt="" aria-hidden className="absolute bottom-[19%] left-[5%] w-[min(34vw,460px)] pointer-events-none"
+      <img src="/art/dzongs/punakha-dzong.svg" alt="" aria-hidden className="absolute bottom-[12%] left-[1%] w-[min(27vw,380px)] pointer-events-none"
         style={{ opacity: dzongIn * 0.9, filter: "brightness(0.34) sepia(0.5) contrast(1.1)" }} />
       <div className="absolute inset-0 flex flex-col items-center justify-end pb-[10svh] px-6 text-center" style={{ opacity: titleIn }}>
         <h1 className="font-display text-6xl md:text-8xl tracking-[0.25em] font-semibold">DRUK YUL</h1>
