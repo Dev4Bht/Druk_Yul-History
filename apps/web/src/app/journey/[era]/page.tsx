@@ -17,9 +17,9 @@ export default async function Era({ params }: { params: Promise<{ era: string }>
   return (<div className={isMonochromeEra(key) ? "theme-mono" : ""}>{isMonochromeEra(key) && <Vibe sat={0} />}
     <PageHero kicker={`Era ${key} · ${m.years}`} title={m.title} lead={m.blurb}
       photo={ph ? { file: ph.file, caption: ph.caption, credit: `Photo: ${ph.author ?? "unknown"} · ${ph.licence} via Wikimedia Commons` } : null} />
-    <article className="px-[7vw] pb-28 max-w-4xl">
+    <article className="px-[7vw] pb-28">
       {events.length === 0 && <Reveal className="panel italic">No records for this era have been researched yet. This is a documented research gap, not a claim that nothing happened.</Reveal>}
-      <Reveal stagger={0.12} className="space-y-8">{events.map((e) => (
+      <Reveal stagger={0.12} className="grid xl:grid-cols-2 2xl:grid-cols-3 gap-8">{events.map((e) => (
         <div key={e.id} className="panel grid md:grid-cols-[8rem_1fr] gap-x-8 gap-y-2">
           <p className="font-display text-4xl text-rubric md:text-right">{e.start.slice(0, 4)}{e.end ? <span className="text-xl">–{e.end.slice(0, 4)}</span> : null}</p>
           <div><h2 className="font-display text-3xl"><Link className="hover:underline underline-offset-4" href={`/archive/${e.slug}`}>{e.title}</Link></h2>

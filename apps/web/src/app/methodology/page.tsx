@@ -6,7 +6,7 @@ export default function Methodology() {
   const stats: [number, string][] = [[events.length, "events"], [people.length, "people"], [places.length, "places"], [sources.length, "sources"], [0, "records reviewed"], [0, "page references verified"]];
   return (<>
     <PageHero kicker="Methodology" title="How we know what we say" lead="From a source, to a claim, to a human editor — and what that means today." />
-    <div className="px-[7vw] pb-32 max-w-5xl space-y-[16vh]">
+    <div className="px-[7vw] pb-32 space-y-[16vh] [&>*]:max-w-3xl [&>*:nth-child(even)]:ml-auto">
       <ScrubText className="font-display text-3xl md:text-5xl leading-[1.2]" text="Every record carries a classification: archaeologically documented, historically documented, primary source, academic interpretation, religious tradition, oral history, legend, disputed, or unverified." />
       <Reveal stagger={0.1} className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">{stats.map(([n, l]) => (
         <div key={l} className="panel"><div className="font-display text-6xl text-rubric"><Counter to={n} /></div><p className="label mt-1">{l}</p></div>))}</Reveal>

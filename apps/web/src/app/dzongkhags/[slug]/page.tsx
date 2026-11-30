@@ -14,7 +14,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const events = c.events.filter((e) => e.places.some((id) => places.some((p) => p.id === id)));
   return (<div>
     <PageHero kicker="Dzongkhag" title={d.name} lead={d.building + (d.verify ? " — the intended building is still to be verified." : "")} />
-    <article className="px-[7vw] pb-28 max-w-4xl space-y-8">
+    <article className="px-[7vw] pb-28 lg:columns-2 2xl:columns-3 gap-8 [&>*]:mb-8 [&>*]:break-inside-avoid">
     {(() => { const ph = photoForDzongkhag(d.slug); return ph ? <Reveal><PhotoFigure photo={ph} alt={`${d.building}, present-day photograph`} /></Reveal> : null; })()}
     <Reveal className="panel"><h2 className="font-display text-3xl">History</h2>
     <p className="my-3 italic">The history of {d.name} has not yet been researched for this archive. This is a documented gap, not a claim that there is none.</p></Reveal>

@@ -21,7 +21,7 @@ export default async function Contribute({ searchParams }: { searchParams: Promi
   const { sent, e } = await searchParams; const events = getContent().events;
   return (<>
     <PageHero kicker="Contribute" title="Help us get it right" lead="Bhutanese historians, researchers and community members: tell us about an error, a missing source, a translation, or an oral history. Nothing is published automatically — every submission is read by an editor and checked against sources." />
-    <div className="px-[7vw] pb-28 max-w-3xl">
+    <div className="px-[7vw] pb-28 max-w-3xl mx-auto">
     {sent && <p role="status" className="border border-rule p-4 my-6">Thank you. Your submission is in the editors’ queue.</p>}
     {e && <p role="alert" className="border border-rule p-4 my-6">{e === "rate" ? "Too many submissions from your connection. Please try again later." : "Please complete the form (a message of at least 20 characters and the consent box)."}</p>}
     <Reveal className="panel"><form action={submit} className="space-y-5">

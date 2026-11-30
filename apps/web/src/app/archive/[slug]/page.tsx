@@ -16,7 +16,7 @@ export default async function Record({ params }: { params: Promise<{ slug: strin
   return (<div className={isMonochromeEra(e.era) ? "theme-mono" : ""}>{isMonochromeEra(e.era) && <Vibe sat={0} />}
     <PageHero kicker={`${e.start}${e.end ? `–${e.end}` : ""} · Era ${e.era} · ${e.datePrecision}`} title={e.title} lead={e.summary}>
       <div className="mt-6 space-y-1"><ClassBadges list={e.classification} /><StatusBadge s={e.editorialStatus} /></div></PageHero>
-    <article className="px-[7vw] pb-28 max-w-4xl space-y-8">
+    <article className="px-[7vw] pb-28 lg:columns-2 2xl:columns-3 gap-8 [&>*]:mb-8 [&>*]:break-inside-avoid">
       {places.filter((p) => photoForPlace(p.slug)).slice(0, 1).map((p) => <Reveal key={p.id}><PhotoFigure photo={photoForPlace(p.slug)!} alt={`${p.name}, present-day photograph`} className="max-w-2xl" /></Reveal>)}
       <Reveal className="panel"><p className="text-lg">{e.description}</p>
         {e.disputeNote && <p className="mt-4 border border-[color:var(--rule-strong)] p-3"><strong>Dispute note:</strong> {e.disputeNote}</p>}</Reveal>
