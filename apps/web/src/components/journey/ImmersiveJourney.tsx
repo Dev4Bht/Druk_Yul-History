@@ -1,14 +1,11 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { createAmbience, recommendProfile, type Ambience, type Profile } from "./audio";
+import { createAmbience, type Ambience, type Profile } from "./audio";
 import { clamp, eraFloat, panelOpacity, smooth } from "./engine";
-import { WORLD_CFG } from "./scene/WorldScene";
-
-const WorldScene = dynamic(() => import("./scene/WorldScene"), { ssr: false });
+import { world, useWorldMode } from "@/lib/world";
 export interface JourneyPhoto { file: string; title: string; pageUrl: string; author: string | null; licence: string; caption: string; width: number; height: number }
 export interface JourneyEra { photo?: JourneyPhoto | null; key: string; slug: string; title: string; years: string; blurb: string; records: { title: string; start: string; slug: string; cls: string }[] }
 
@@ -17,19 +14,12 @@ export default function ImmersiveJourney({ eras, fallback }: { eras: JourneyEra[
   const N = eras.length;
   const wrap = useRef<HTMLDivElement>(null), flags = useRef<HTMLImageElement>(null);
   const photoEls = useRef<(HTMLElement | null)[]>([]), cursor = useRef<HTMLDivElement>(null), panels = useRef<(HTMLDivElement | null)[]>([]), railDots = useRef<(HTMLButtonElement | null)[]>([]);
-  const state = useRef({ p: 0 }).current;
-  const [mode, setMode] = useState<"pending" | "immersive" | "reading">("pending");
-  const [profile, setProfile] = useState<Profile>("auto"), [eff, setEff] = useState<"ultra" | "balanced">("ultra"), [sound, setSound] = useState(false), [ready, setReady] = useState(false);
+  const state = world;                                   // shared with the persistent WebGL scene in the root layout
+  const mode = useWorldMode();
+  const [profile, setProfile] = useState<Profile>("auto"), [sound, setSound] = useState(false);
   const amb = useRef<Ambience | null>(null), soundOn = useRef(false);
 
-  useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches, lite = (navigator as any).connection?.saveData === true;
-    let gl2 = false; try { gl2 = !!document.createElement("canvas").getContext("webgl2"); } catch {}
-    let saved: Profile = "auto"; try { saved = (localStorage.getItem("druk-profile") as Profile) || "auto"; } catch {}
-    setProfile(saved); const e = saved === "auto" ? recommendProfile() : saved;
-    if (e !== "lite") setEff(e);
-    setMode(reduced || lite || !gl2 || e === "lite" ? "reading" : "immersive");
-  }, []);
+  useEffect(() => { try { setProfile((localStorage.getItem("druk-profile") as Profile) || "auto"); } catch {} }, []);
   const pick = (p: Profile) => { try { localStorage.setItem("druk-profile", p); } catch {} location.reload(); };
   const toggleSound = () => { if (!amb.current) amb.current = createAmbience(); const on = !soundOn.current; soundOn.current = on; amb.current.setOn(on); setSound(on); };
   useEffect(() => () => { amb.current?.dispose(); }, []);
@@ -66,8 +56,7 @@ export default function ImmersiveJourney({ eras, fallback }: { eras: JourneyEra[
   if (mode === "reading") return <>{fallback}<p className="text-center text-sm my-8">Lite / reduced-motion view. <button className="link" onClick={() => pick("auto")}>Switch to the immersive journey</button></p></>;
   return (
     <div ref={wrap} style={{ height: `${N * 190 + 100}vh` }} className="relative">
-      <div className="stage sticky top-0 h-svh overflow-hidden bg-bg text-fg">
-        {mode === "immersive" && <WorldScene state={state} cfg={WORLD_CFG[eff]} />}
+      <div className="stage sticky top-0 h-svh overflow-hidden text-fg">
         <img ref={flags} src="/art/bg/prayer-flag-sky.svg" alt="" aria-hidden className="absolute top-0 left-1/2 w-[110vw] max-w-none pointer-events-none"
           style={{ opacity: 0, clipPath: "inset(0 0 70% 0)", WebkitMaskImage: "linear-gradient(to bottom,#000 14%,transparent 29%)", maskImage: "linear-gradient(to bottom,#000 14%,transparent 29%)" }} />
         <div aria-hidden className="absolute inset-0 pointer-events-none" style={{ background: "linear-gradient(90deg, rgba(5,5,8,.58) 0%, rgba(5,5,8,.22) 38%, transparent 62%)" }} />

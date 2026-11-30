@@ -100,7 +100,7 @@ export default function OpeningScene() {
   const dragonIn = skipped ? 1 : seg(t, 7.5, 10.5), settle = skipped ? 1 : seg(t, 10.8, 13);
   const dragonX = skipped ? 0 : (1 - dragonIn) * -30;
   return (
-    <section className="stage relative h-[calc(100svh-72px)] overflow-hidden bg-bg text-fg" aria-label="Opening">
+    <section className="stage relative h-svh overflow-hidden bg-bg text-fg" aria-label="Opening">
       <canvas ref={canvas} className="absolute inset-0 w-full h-full" role="img" aria-label="Animated Himalayan sunrise with layered mountains, mist and a distant dzong" />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/art/dzongs/punakha-dzong.svg" alt="" aria-hidden className="absolute bottom-[19%] left-[5%] w-[min(24vw,320px)] pointer-events-none"

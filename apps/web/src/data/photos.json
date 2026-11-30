@@ -1,5 +1,45 @@
 [
  {
+  "file": "/photos/gasa-dzong-45622347.jpg",
+  "category": "Gasa Dzong",
+  "title": "Gasa Dzong Jigme Dorjee National Park AJTJ IMG1444.JPG",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Gasa_Dzong_Jigme_Dorjee_National_Park_AJTJ_IMG1444.JPG",
+  "author": "A. J. T. Johnsingh, WWF-India and NCF",
+  "licence": "CC BY-SA 3.0",
+  "width": 2816,
+  "height": 2112
+ },
+ {
+  "file": "/photos/gasa-dzong-98757487.jpg",
+  "category": "Gasa Dzong",
+  "title": "Gasa dzong.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Gasa_dzong.jpg",
+  "author": "Norbu2023",
+  "licence": "CC BY-SA 4.0",
+  "width": 5472,
+  "height": 3072
+ },
+ {
+  "file": "/photos/gasa-dzong-bccfdc4a.jpg",
+  "category": "Gasa Dzong",
+  "title": "Gasa Dzong.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Gasa_Dzong.jpg",
+  "author": "Christopher J. Fynn",
+  "licence": "CC BY-SA 3.0",
+  "width": 7244,
+  "height": 4765
+ },
+ {
+  "file": "/photos/jakar-dzong-0512c0fe.jpg",
+  "category": "Jakar Dzong",
+  "title": "Bumthang-Jakar Dzong-02-2015-gje.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Bumthang-Jakar_Dzong-02-2015-gje.jpg",
+  "author": "Gerd Eichmann",
+  "licence": "CC BY-SA 4.0",
+  "width": 5184,
+  "height": 3456
+ },
+ {
   "file": "/photos/jakar-dzong-6175676b.jpg",
   "category": "Jakar Dzong",
   "title": "Jakar Dzong 2021-10-19.jpg",
@@ -20,14 +60,14 @@
   "height": 3471
  },
  {
-  "file": "/photos/jakar-dzong-0512c0fe.jpg",
-  "category": "Jakar Dzong",
-  "title": "Bumthang-Jakar Dzong-02-2015-gje.jpg",
-  "pageUrl": "https://commons.wikimedia.org/wiki/File:Bumthang-Jakar_Dzong-02-2015-gje.jpg",
-  "author": "Gerd Eichmann",
-  "licence": "CC BY-SA 4.0",
-  "width": 5184,
-  "height": 3456
+  "file": "/photos/kyichu-lhakhang-108c4241.jpg",
+  "category": "Kyichu Lhakhang",
+  "title": "Kyichu Lhakhang temple in he Paro Valley, Bhutan - panoramio (10).jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Kyichu_Lhakhang_temple_in_he_Paro_Valley,_Bhutan_-_panoramio_(10).jpg",
+  "author": "David Broad",
+  "licence": "CC BY 3.0",
+  "width": 4288,
+  "height": 2848
  },
  {
   "file": "/photos/kyichu-lhakhang-579588e3.jpg",
@@ -38,5 +78,15 @@
   "licence": "CC BY 3.0",
   "width": 4288,
   "height": 2848
+ },
+ {
+  "file": "/photos/kyichu-lhakhang-cbfdfe89.jpg",
+  "category": "Kyichu Lhakhang",
+  "title": "Paro - Kichu Tempel ab dem 7.Jh..JPG",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Paro_-_Kichu_Tempel_ab_dem_7.Jh..JPG",
+  "author": "Franzfoto",
+  "licence": "CC BY-SA 3.0",
+  "width": 5472,
+  "height": 3080
  }
 ]

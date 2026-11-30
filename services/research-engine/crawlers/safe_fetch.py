@@ -8,7 +8,7 @@ from __future__ import annotations
 import ipaddress, socket, time, urllib.request, urllib.robotparser, urllib.parse
 from dataclasses import dataclass, field
 
-USER_AGENT = "DrukYulResearchBot/0.1 (heritage research; respects robots.txt)"
+USER_AGENT = "DrukYulResearchBot/0.1 (https://github.com/Dev4Bht/Druk_Yul-History; heritage research, low-rate, respects robots.txt)"
 ALLOWED_TYPES = ("text/html", "application/pdf", "text/plain", "application/json", "application/xml", "text/xml")
 
 

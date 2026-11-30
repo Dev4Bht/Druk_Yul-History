@@ -1,16 +1,24 @@
 import Link from "next/link";
 import { searchEvents } from "@/lib/content";
-import { ClassBadges } from "@/components/Badges";
+import { classificationLabel } from "@druk-yul/design-system";
+import { PageHero, Reveal } from "@/components/story";
 export const metadata = { title: "Archive" };
 export default async function Archive({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const { q = "" } = await searchParams; const results = searchEvents(q);
-  return (<div className="max-w-3xl mx-auto px-6 pt-14">
-    <p className="label">Archive</p><h1 className="font-display text-5xl">Search the records</h1>
-    <form role="search" className="my-6 flex gap-2"><label htmlFor="q" className="sr-only">Search</label>
-      <input id="q" name="q" defaultValue={q} placeholder="e.g. Zhabdrung, treaty, 1865" className="flex-1 bg-transparent border border-[color:var(--rule-strong)] px-3 py-2" />
-      <button className="px-5 btn">Search</button></form>
-    <p className="opacity-70 text-sm">Interim keyword search (title weighted). Full-text, trigram and Dzongkha-aware search arrive with Postgres in Phase 6.</p>
-    <p className="my-4" aria-live="polite">{results.length} record{results.length === 1 ? "" : "s"}</p>
-    <ul className="space-y-6">{results.map((e) => (<li key={e.id}><Link className="font-display text-2xl hover:underline underline-offset-4" href={`/archive/${e.slug}`}>{e.title}</Link>
-      <p>{e.summary}</p><ClassBadges list={e.classification} /></li>))}</ul></div>);
+  return (<>
+    <PageHero kicker="Archive" title="Search the records" lead="Every record is classified, cited, and labelled as a draft until a historian has reviewed it.">
+      <form role="search" className="mt-8 flex gap-2 max-w-xl"><label htmlFor="q" className="sr-only">Search</label>
+        <input id="q" name="q" defaultValue={q} placeholder="Zhabdrung, treaty, 1865…" className="flex-1 bg-black/50 border border-[color:var(--rule-strong)] px-4 py-3 text-lg" />
+        <button className="btn">Search</button></form>
+    </PageHero>
+    <div className="px-[7vw] pb-24 max-w-5xl">
+      <p className="label mb-8" aria-live="polite">{results.length} record{results.length === 1 ? "" : "s"}{q && ` for “${q}”`}</p>
+      <Reveal stagger={0.08} className="space-y-6">{results.map((e) => (
+        <Link key={e.id} href={`/archive/${e.slug}`} className="panel block group hover:border-[color:var(--rule-strong)] transition-colors">
+          <p className="label">{e.start.slice(0, 4)} · Era {e.era}</p>
+          <h2 className="font-display text-3xl group-hover:text-rubric transition-colors">{e.title}</h2>
+          <p className="my-2">{e.summary}</p><p className="label italic">{e.classification.map((c) => classificationLabel[c] ?? c).join(" · ")}</p>
+        </Link>))}</Reveal>
+      <p className="text-sm opacity-70 mt-10">Interim keyword search (title-weighted). Full-text and Dzongkha-aware search are planned.</p>
+    </div></>);
 }

@@ -69,3 +69,10 @@ Accepted: earlier work was a styled reading site. `/journey` rebuilt as the scro
 - Active Theory's own site refused to run in headless Chrome ("Not Supported"), so it could not be captured; the technique list is from knowledge of such sites, not a copy of any asset.
 - Perf: NOT meaningfully measured — headless uses SwiftShader (software GL). Real-GPU fps, mobile and low-end testing still required. Balanced profile = 90k points, no CA/noise; Lite = reading list.
 - Still missing: sound reacts to scenes only crudely; Eras I–III/VII/IX have landscape only; no modern-Bhutan elements; text-mask reveals only on headings.
+
+## Update — every page immersive, each with its own world (owner: "not the same immersive figure at all")
+- Rejected approach: one shared valley behind every page. Now the valley belongs to `/journey` only; all other routes use `components/backdrop` (9 distinct fragment-shader worlds, one lightweight renderer, cross-faded by route, reacts to scroll + cursor; 0.75/0.5 resolution scale by profile).
+- Shared storytelling kit `components/story.tsx` (Reveal, WordTitle, ScrubText, Counter, Tilt, PageHero) + sticky-year TimelineStory + full-screen Menu + page transitions.
+- Bugs found by frame capture: solid world wrapper hid backdrops; `gsap.from` + React dev double-mount left titles stuck hidden (use `fromTo`); lamp glows clipped at cell edges; **MapLibre 6 worker never loaded so the atlas map had never rendered** (worker `.mjs` + shared chunk now served from `/public/vendor/maplibre`).
+- Photo credits manifest rebuilt from discovery data (9 photos, all credited). Wikimedia still returns 429 on media downloads; crawler now identifies itself by the public repo URL. Retry later, slowly.
+- Not yet done: frame-rate measurement on a real GPU/phone for the new backdrops; accessibility audit of the new menu/overlays; mobile pass on every page.

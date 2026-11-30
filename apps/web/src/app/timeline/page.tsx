@@ -1,13 +1,13 @@
-import Link from "next/link";
-import { getContent } from "@/lib/content";
-import { ClassBadges } from "@/components/Badges";
+import { getContent, ERA_META } from "@/lib/content";
+import { classificationLabel } from "@druk-yul/design-system";
+import { PageHero } from "@/components/story";
+import TimelineStory from "@/components/TimelineStory";
 export const metadata = { title: "Timeline" };
 export default function Timeline() {
   const { events } = getContent();
-  return (<div className="max-w-3xl mx-auto px-6 pt-16">
-    <header className="text-center"><p className="label">Chronology</p><h1 className="font-display text-6xl mt-2">Dated Records</h1>
-      <div className="ornament my-6"><i /></div><p className="italic">Dates carry the precision the sources support; traditional dates are approximate.</p></header>
-    <ol className="mt-12">{events.map((e) => (<li key={e.id} className="grid grid-cols-[7.5rem_1fr] gap-6 py-5 border-t border-rule">
-      <p className="font-display text-2xl text-rubric text-right">{e.start}{e.end ? `–${e.end.slice(0, 4)}` : ""}<span className="block label text-sm">{e.datePrecision === "approximate" ? "approx." : ""}</span></p>
-      <div><Link href={`/archive/${e.slug}`} className="font-display text-2xl hover:underline underline-offset-4">{e.title}</Link><ClassBadges list={e.classification} /></div></li>))}</ol></div>);
+  const items = events.map((e) => ({ id: e.id, slug: e.slug, title: e.title, start: e.start, end: e.end, era: e.era, eraTitle: `Era ${e.era} · ${ERA_META[e.era].title}`, precision: e.datePrecision, summary: e.summary, cls: e.classification.map((c) => classificationLabel[c] ?? c).join(" · ") }));
+  return (<>
+    <PageHero kicker="Chronology" title="Fourteen centuries, in order" lead="Scroll to travel. The land behind you changes with every era, and each date shows the precision the sources support." />
+    <TimelineStory items={items} />
+  </>);
 }

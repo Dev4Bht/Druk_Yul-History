@@ -1,10 +1,12 @@
 import { getContent } from "@/lib/content";
+import { PageHero, Reveal } from "@/components/story";
 export const metadata = { title: "Source registry" };
 export default function Sources() {
   const { sources } = getContent();
-  return (<div className="max-w-4xl mx-auto px-6 pt-14"><p className="label">Source registry</p><h1 className="font-display text-5xl">Where the records come from</h1>
-    <p className="my-4">Reuse status says what we may reproduce. “Metadata and summary only” means we link and write our own summaries; we do not copy text.</p>
-    <table className="w-full text-left text-sm"><caption className="sr-only">Source registry</caption>
-      <thead><tr className="label"><th className="py-2">Source</th><th>Type</th><th>Reuse</th><th>Probe</th></tr></thead>
-      <tbody>{sources.map((s) => (<tr key={s.id} className="border-t border-rule align-top"><td className="py-2">{s.url ? <a className="link" href={s.url}>{s.title}</a> : s.title}{s.author && <span className="opacity-70"> — {s.author}{s.year ? `, ${s.year}` : ""}</span>}</td><td>{s.type}</td><td>{s.reuse}</td><td>{s.robotsProbe}</td></tr>))}</tbody></table></div>);
+  return (<>
+    <PageHero kicker="Source registry" title="Where the records come from" lead="“Metadata and summary only” means we link and write our own summaries; we never copy text we have no right to reproduce." />
+    <div className="px-[7vw] pb-24 max-w-5xl"><Reveal stagger={0.05} className="space-y-3">{sources.map((s) => (
+      <div key={s.id} className="panel !p-5 grid md:grid-cols-[1fr_auto] gap-2"><div><p className="font-display text-2xl">{s.url ? <a className="link" href={s.url} rel="noreferrer noopener">{s.title}</a> : s.title}</p>
+        <p className="text-sm opacity-80">{s.author ? `${s.author}${s.year ? `, ${s.year}` : ""} · ` : ""}{s.type}</p></div>
+        <div className="text-sm md:text-right"><p className="label">{s.reuse}</p><p className="opacity-70">{s.robotsProbe}</p></div></div>))}</Reveal></div></>);
 }
