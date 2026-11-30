@@ -69,17 +69,17 @@ export function PageHero({ kicker, title, lead, photo, children }: { kicker: str
     return () => { tw.scrollTrigger?.kill(); tw.kill(); };
   }, []);
   return (
-    <header className="relative min-h-[78svh] flex items-end overflow-hidden px-[7vw] pb-[9vh] pt-36">
+    <header className={`relative ${photo ? "min-h-[64svh]" : "min-h-[42svh]"} flex items-end overflow-hidden px-[7vw] pb-14 pt-32`}>
       {photo && <div aria-hidden className="absolute inset-0 -z-0"><img ref={bg} src={photo.file} alt="" className="w-full h-full object-cover opacity-45" /><div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(5,5,8,.5), rgba(5,5,8,.92))" }} /></div>}
       <div className="relative max-w-4xl">
         <p className="label !text-[color:var(--rubric)]">{kicker}</p>
         <WordTitle text={title} className="font-display text-6xl md:text-8xl leading-[1.02] mt-3" />
         <div className="ornament !justify-start my-6 !text-[color:var(--rubric)]"><i /></div>
-        {lead && <p className="text-xl md:text-2xl max-w-2xl opacity-90">{lead}</p>}
+        {lead && <p className="text-xl md:text-2xl max-w-3xl opacity-90">{lead}</p>}
         {children}
       </div>
       {photo && <p className="absolute bottom-3 right-4 text-[11px] opacity-70 max-w-md text-right">{photo.caption}. {photo.credit}</p>}
-      <p aria-hidden className="absolute bottom-4 left-1/2 -translate-x-1/2 label animate-pulse max-md:hidden">Scroll</p>
+      
     </header>
   );
 }

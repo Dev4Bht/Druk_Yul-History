@@ -21,4 +21,6 @@ const DZ_CATEGORY: Record<string, string> = { bumthang: "Jakar Dzong", gasa: "Ga
 const PLACE_CATEGORY: Record<string, string> = { "punakha-dzong": "Punakha Dzong", "trongsa-dzong": "Trongsa Dzong", "simtokha-dzong": "Simtokha Dzong", "jakar-dzong": "Jakar Dzong", "tashichho-dzong": "Tashichho Dzong", "rinpung-dzong": "Rinpung Dzong" };
 const best = (c?: string) => (c ? all.filter((x) => x.category === c).sort((a, b) => b.width * b.height - a.width * a.height)[0] ?? null : null);
 export const photoForDzongkhag = (slug: string) => best(DZ_CATEGORY[slug]);
-export const photoForPlace = (slug: string) => best(PLACE_CATEGORY[slug]);
+/** Hand-picked covers where the largest photo is not the best one (e.g. Simtokha: a signboard was the biggest file). */
+const PICK: Record<string, string> = { "simtokha-dzong": "simtokha-dzong-339b88ff" };
+export const photoForPlace = (slug: string) => (PICK[slug] ? all.find((x) => x.file.includes(PICK[slug])) ?? null : null) ?? best(PLACE_CATEGORY[slug]);
