@@ -24,31 +24,37 @@ export default function OpeningScene() {
   const reduced = useRef(false);
 
   useEffect(() => {
-    let seen = false;
-    try { seen = localStorage.getItem("druk-intro-seen") === "1"; } catch {}
     reduced.current = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (seen || reduced.current) { setT(DURATION); setSkipped(true); }
+    if (reduced.current) { setT(DURATION); setSkipped(true); }
     setReady(true);
   }, []);
 
   // animation clock — single rAF, paused when hidden/offscreen/skipped
   useEffect(() => {
-    if (!ready || skipped) return;
-    let raf = 0, start = performance.now();
-    /* 1.6x speed: sky, mountains, sun, then title (~3s in) */ const loop = (now: number) => { const el = ((now - start) / 1000) * 1.6; setT(Math.min(el, DURATION)); if (el < DURATION) raf = requestAnimationFrame(loop); else finish(); };
+    if (!ready) return;
+    // The intro plays on EVERY visit; afterwards the scene keeps drifting (the clock never stops). Reduced-motion: jump to the end, drift slowly.
+    let raf = 0, last = performance.now(), el = reduced.current ? DURATION : 0;
+    const loop = (now: number) => {
+      const dt = Math.min(0.1, (now - last) / 1000); last = now;
+      if (jump.current) { el = Math.max(el, DURATION); jump.current = false; }
+      el += dt * (reduced.current ? 0.25 : 1.6); setT(el);
+      if (el >= DURATION && !marked.current) { marked.current = true; finish(); }
+      raf = requestAnimationFrame(loop);
+    };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
-  }, [ready, skipped]);
+  }, [ready]);
 
+  const jump = useRef(false), marked = useRef(false);
   function finish() { try { localStorage.setItem("druk-intro-seen", "1"); } catch {} setSkipped(true); }
-  const skip = () => { setT(DURATION); finish(); };
+  const skip = () => { jump.current = true; };
 
   // draw
   useEffect(() => {
     const c = canvas.current; if (!c) return; const ctx = c.getContext("2d"); if (!ctx) return;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const w = (c.width = c.clientWidth * dpr), h = (c.height = c.clientHeight * dpr);
-    const live = skipped ? 0 : t; const tt = skipped ? DURATION : t; void live;
+    const tt = t;
     const sun = seg(tt, 5, 8.5), mount = seg(tt, 2, 5), fade = seg(tt, 0, 2), drift = tt * 12;
     ctx.fillStyle = "#0b0a08"; ctx.fillRect(0, 0, w, h);
     // sky
@@ -57,12 +63,12 @@ export default function OpeningScene() {
     ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
     // sun glow
     const sy = h * (0.75 - 0.18 * sun);
-    const rg = ctx.createRadialGradient(w * 0.62, sy, 0, w * 0.62, sy, h * 0.6);
+    const rg = ctx.createRadialGradient(w * (0.62 + 0.015 * Math.sin(tt * 0.3)), sy, 0, w * 0.62, sy, h * (0.6 + 0.04 * Math.sin(tt * 0.9)));
     rg.addColorStop(0, `rgba(255,214,120,${0.75 * sun})`); rg.addColorStop(1, "rgba(255,214,120,0)");
     ctx.fillStyle = rg; ctx.fillRect(0, 0, w, h);
     // ridgelines back→front: far = tall, pale, hazy; near = low, dark
     RIDGES.forEach((seed, k) => {
-      const base = h * (0.50 + k * 0.085), amp = h * (0.20 - k * 0.022), a = mount * (0.45 + k * 0.14);
+      const base = h * (0.50 + k * 0.085) + Math.sin(tt * 0.35 + k * 1.3) * h * 0.006 * mount, amp = h * (0.20 - k * 0.022), a = mount * (0.45 + k * 0.14);
       ctx.beginPath(); ctx.moveTo(0, h);
       for (let i = 0; i <= 160; i++) { const u = i / 160; ctx.lineTo(u * w, base - amp * (0.55 + 0.5 * ridgeY(seed, u)) * mount); }
       ctx.lineTo(w, h); ctx.closePath();
@@ -116,7 +122,7 @@ export default function OpeningScene() {
       </div>
       <div className="absolute top-8 right-8 flex gap-2 text-sm">
         <button onClick={toggleSound} aria-pressed={sound} className="px-3 py-1 text-sm bg-black/50 shadow-[inset_0_0_0_1px_rgba(197,160,89,.7)]">Sound: {sound ? "on" : "off"}</button>
-        {!skipped && <button onClick={skip} className="px-3 py-1 text-sm bg-black/50 shadow-[inset_0_0_0_1px_rgba(197,160,89,.7)]">Skip intro</button>}
+        {t < DURATION && <button onClick={skip} className="px-3 py-1 text-sm bg-black/50 shadow-[inset_0_0_0_1px_rgba(197,160,89,.7)]">Skip intro</button>}
       </div>
       <div aria-hidden className="absolute inset-4 pointer-events-none shadow-[inset_0_0_0_1px_rgba(197,160,89,.6)]" />
       
