@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Source_Serif_4, Noto_Serif_Tibetan } from "next/font/google";
 import Masthead from "@/components/Masthead";
 import GlobalWorld from "@/components/world/GlobalWorld";
+import Delight from "@/components/Delight";
 import Backdrop from "@/components/backdrop/Backdrop";
 import "./globals.css";
 
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="skip">Skip to content</a>
         <GlobalWorld />
         <Backdrop />
+        <Delight />
         <Masthead />
         <main id="main">{children}</main>
         <footer className="px-6 py-12 mt-24 text-center text-sm" style={{ background: "linear-gradient(180deg, transparent, rgba(5,5,8,.85))" }}>
