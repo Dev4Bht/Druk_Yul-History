@@ -4,7 +4,7 @@ Machine-readable, checksummed list: `assets/manifest.json` — regenerate with `
 
 ## Origin
 Repository was empty on 2026-11-27. Artwork was imported from the project owner's shared Drive folder **"Bhutanese SVG Design Library"** (read via the Drive connector / public link). Nothing was overwritten.
-**Licence and authorship: TO BE CONFIRMED** for every file below — they are supplied artwork, not yet cleared for public release.
+**Licence: CC BY 4.0, released by the project owner (confirmed 2026-11-30; see `NOTICE.md`).** Cultural/artistic review by a Bhutanese artist is still outstanding.
 
 ## Accuracy statements
 - **Dragons** (`dragons/`): stylised illustration of the Druk; not yet reviewed by a Bhutanese artist.
@@ -65,7 +65,6 @@ Done (B&W study): Gasa, Lhuentse, Pemagatshel, Samdrup Jongkhar, Samtse (adminis
 `apps/web/src/components/museum/DzongModel.tsx` — parametric massing (tapered whitewashed blocks, red band, stacked hip roofs, gilded tower roof, window boxes). Layouts in `lib/museum.ts`. **Provisional: not measured, not a reconstruction.** Needed to replace: survey-based models (GLB, Meshopt/KTX2, LODs) reviewed by Bhutanese architects.
 
 ## Still required
-- Confirmed authorship/licence for all artwork.
 - Bhutanese artist review of the Druk and dzong drawings.
 - Licensed archival photographs (royal gallery) — none sourced.
 - Surveyed/architectural data for any claim of "reconstruction" (none exists in this repo).

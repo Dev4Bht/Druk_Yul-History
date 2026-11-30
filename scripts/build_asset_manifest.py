@@ -10,7 +10,7 @@ GROUPS = {
   "dzongs-bw": dict(subject="Dzong study (black & white)", accuracy="Reference-based study; not surveyed. Some target buildings are flagged 'verify' in district-checklist.csv (e.g. Samtse, Haa)."),
   "backgrounds": dict(subject="Background / motif", accuracy="Generic stylised background; not a documented Bhutanese pattern until a reviewer confirms."),
 }
-LICENCE = "Supplied by project owner via shared Drive folder 'Bhutanese SVG Design Library'; author and licence TO BE CONFIRMED"
+LICENCE = "CC BY 4.0 — released by the project owner (Dev4Bht), confirmed 2026-11-30; see NOTICE.md"
 out, bad = [], []
 for f in sorted((ROOT / "assets/svg").rglob("*.svg")):
     txt = f.read_text(errors="replace")

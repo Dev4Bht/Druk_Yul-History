@@ -4,7 +4,7 @@
 A living digital museum of Bhutanese history: an immersive scroll-driven WebGL journey, a searchable cited archive, an atlas, a provisional 3D heritage museum, and an editorial platform so Bhutanese historians can review and correct what is published.
 
 > **Status: early research build — not ready for public release.**
-> Every historical record is a **draft** awaiting expert review; no page reference has been verified by a human; Dzongkha beyond the title is unreviewed; artwork licences are unconfirmed. See [What is and isn't done](#what-is-and-isnt-done).
+> Every historical record is a **draft** awaiting expert review; no page reference has been verified by a human; Dzongkha beyond the title is unreviewed; the artwork has not been reviewed by a Bhutanese artist. See [What is and isn't done](#what-is-and-isnt-done).
 
 ---
 
@@ -107,7 +107,7 @@ Photographs: `python3 -I scripts/sync_photos.py` copies credited files to `apps/
 - **Journey polish:** performance not measured on real GPUs/phones; audio basic; some eras landscape-only.
 - **Not started:** royal gallery (needs licensed photographs), deployment, Lighthouse/a11y audits, user-management UI, 2FA, Postgres store for the editorial platform.
 
-**Needs people:** a Bhutanese/Himalayan historian or editor to review records; a Dzongkha reviewer; a Bhutanese artist/architect to review any artwork or model; confirmation of artwork authorship and licences.
+**Needs people:** a Bhutanese/Himalayan historian or editor to review records; a Dzongkha reviewer; a Bhutanese artist/architect to review any artwork or model.
 
 ## Documentation
 
@@ -115,8 +115,9 @@ Photographs: `python3 -I scripts/sync_photos.py` copies credited files to `apps/
 
 ## Licences & credits
 
-- Code: project code (licence to be chosen by the owner).
+- Code and documentation: **MIT** (`LICENSE`).
 - Map boundaries: Natural Earth (public domain).
 - Photographs: individual creators via Wikimedia Commons under their stated licences — credits are in `assets/photographs/manifest.json` and shown beside each image.
-- Supplied SVG artwork (`assets/svg`): provided by the project owner; **author and licence to be confirmed** before any public release.
+- Supplied SVG artwork (`assets/svg`): **CC BY 4.0**, released by the project owner (credit: Druk Yul project owner, Dev4Bht). Dzong drawings are stylised studies, not surveyed elevations.
+- Full third-party table: `NOTICE.md`.
 - Fonts: Cormorant Garamond, Source Serif 4, Noto Serif Tibetan (SIL OFL, via next/font).

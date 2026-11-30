@@ -30,7 +30,7 @@ Licences to confirm at install: GSAP (free incl. ScrollTrigger under current GSA
 - Design direction: dark "editorial" look replaced by classical printed-book system; old eras monochrome.
 - Assets: 28 supplied SVGs organised under `assets/svg/{dragons,dzongs,dzongs-bw,backgrounds}` with `assets/manifest.json`; unsafe-content scanner added.
 - Excluded on purpose: Chinese-style dragons, 3D models, people portraits (see ASSET_MANIFEST).
-- Open: artwork licence/authorship; Bhutanese artist review; Dzongkha reviewer.
+- Open: Bhutanese artist review of artwork; Dzongkha reviewer. (Artwork licence confirmed CC BY 4.0 by the owner, 2026-11-30.)
 
 ## Update — dzongkhag directory & era plates
 - `/dzongkhags` and `/dzongkhags/[slug]` (20 pages): principal dzong per the owner's `district-checklist.csv`, B&W study where one exists (13/20), explicit "history not yet researched", links to related draft records. Monochrome theme.
